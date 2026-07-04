@@ -4,7 +4,7 @@
 
 Interaktívna webová aplikácia, ktorá zamestnávateľovi prepočíta, koľko môže získať od štátu pri prijatí dlhodobo nezamestnaného uchádzača v rámci národného projektu **Finančné stimuly pre zamestnanosť** (ÚPSVaR, podaktivita 1 — Mentorované zapracovanie). Vychádza z oficiálneho dokumentu *Oznámenie č. 8/2026/§54, Aktualizácia č. 7* (účinnosť od 1. 5. 2026), projekt je financovaný z ESF+ / Program Slovensko 2021–2027.
 
-*English summary below.*
+*English version: [README.en.md](README.en.md)*
 
 ![Úvodná obrazovka s kľúčovými číslami a profilom uchádzačky](assets/01-uvod.png)
 
@@ -45,12 +45,6 @@ Hodnoty príspevkov, stropy a doby trvania sú prevzaté z oficiálneho dokument
 ## Upozornenie
 
 Aplikácia je **informačný a orientačný nástroj**, nie právne záväzný dokument. Parametre projektu sa môžu meniť ďalšími aktualizáciami — pred podaním žiadosti odporúčam overiť aktuálne znenie na [upsvr.gov.sk](https://www.upsvr.gov.sk) alebo priamo na príslušnom úrade práce.
-
----
-
-## English summary
-
-Interactive single-page web app that calculates the financial incentives a Slovak employer can receive for hiring a long-term unemployed candidate under the national programme *Financial Incentives for Employment* (Labour Office, "Mentored onboarding" sub-activity, ESF+ funded). The user enters a gross salary and the app instantly computes the total labour cost, the monthly state subsidy (with official caps), mentor allowance, and the employer's total costs and savings over the mandatory 15-month horizon — including scenario comparisons across candidate categories and a part-time employee vs. student-worker cost break-even analysis with SWOT. Built as a single HTML file with vanilla JavaScript and Chart.js, hosted on GitHub Pages. Informational tool only, based on the official notice effective 1 May 2026.
 
 ---
 *Ing. Jaroslava Guspanová · [LinkedIn](https://www.linkedin.com/in/jaroslava-guspanova/) · dashboard vytvorený s pomocou AI*
