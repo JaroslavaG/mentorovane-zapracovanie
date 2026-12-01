@@ -158,6 +158,7 @@ body{font-family:'Inter',sans-serif;background:#FAF6F0;color:var(--text);min-hei
 .card-title{font-family:'Sora',sans-serif;font-size:14px;font-weight:700;color:var(--navy);margin-bottom:16px;padding-bottom:10px;border-bottom:1px solid var(--slate);}
 .card-subtitle{font-size:11.5px;color:var(--text-muted);margin-top:-10px;margin-bottom:16px;line-height:1.6;}
 .card-grid{display:grid;gap:16px;}
+.card-grid>*{min-width:0;} /* grafy nesmú roztiahnuť stĺpec mriežky nad šírku obrazovky */
 .grid-2{grid-template-columns:1fr 1fr;}
 .grid-3{grid-template-columns:1fr 1fr 1fr;}
 .grid-4{grid-template-columns:repeat(4,1fr);}
@@ -584,8 +585,8 @@ body{font-family:'Inter',sans-serif;background:#FAF6F0;color:var(--text);min-hei
 
     <!-- INTERACTIVE BRUTTO INPUT -->
     <div class="card" id="calc-controls" style="margin-bottom:16px;background:var(--sky-pale);border-color:var(--sky);">
-      <div style="font-weight:700;font-size:13px;color:var(--steel);margin-bottom:4px;">💶 Interaktívny prepočet pre plný úväzok (TPP)</div>
-      <div style="font-size:11px;color:var(--text-muted);line-height:1.5;margin-bottom:4px;">Predvolené hodnoty zodpovedajú <strong>Aktualizácii č. 8</strong> (účinnosť 14. 7. 2026) pre prioritný balík vrátane DNO. Všetky polia sú upraviteľné – zmeny sa prejavia okamžite aj na záložke „Porovnanie skupín projektu".</div>
+      <div style="font-weight:700;font-size:13px;color:var(--steel);margin-bottom:4px;">💶 Interaktívny prepočet príspevku (plný aj skrátený úväzok)</div>
+      <div style="font-size:11px;color:var(--text-muted);line-height:1.5;margin-bottom:4px;">Predvolené hodnoty zodpovedajú <strong>Aktualizácii č. 8</strong> (účinnosť 14. 7. 2026) pre prioritný balík vrátane DNO. V režime <strong>podľa oznámenia</strong> sa sadzba, strop a doby odvodia automaticky z cieľovej skupiny, schémy a úväzku; upraviteľné sú vo <strong>voľnej simulácii</strong>. Zmeny sa prejavia okamžite aj na záložke „Porovnanie skupín projektu".</div>
 
       <!-- Režim výpočtu -->
       <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px;">
