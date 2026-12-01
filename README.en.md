@@ -18,6 +18,7 @@ Calculation rules per Notice No. 9/2026/§54, Update No. 8:
 - **Wage subsidy** = the lower of *rate × TLC* and *€1,075.98 × working-time ratio*, rounded down to the nearest cent (p. 12). The rate is 80 % under de minimis; under the state aid scheme 50 % (disadvantaged worker) or 75 % (worker with a disability).
 - **Maximum mentor allowance** = €322.79 × working-time ratio, rounded down (pp. 13–14). The amount derives from the national average wage, **not from the hired employee's wage**, and is not multiplied by the number of mentees. It is shown as an indicative maximum for whole months of mentoring.
 - **FSZ I conditions** — a fixed-term contract or fewer than 20 hours a week shows the unmet condition and suspends the subsidy estimate (p. 11). The threshold is checked in hours, so e.g. 18.75 h out of 37.5 h does not meet it.
+- **FSZ II conditions** — under the separate Notice No. 2/2026 (pp. 8–9) a contract of at least one year is enough; the 20-hour weekly minimum applies equally.
 - **Long-term unemployment condition** — at least 12 consecutive months of registration, evaluated from the registration start date as of today. The result is shown as *condition met*; eligibility is decided by the Labour Office.
 - **TLC** = gross wage × 136.2 % (36.2 % employer contributions) — a model assumption.
 

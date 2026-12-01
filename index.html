@@ -626,7 +626,8 @@ body{font-family:'Inter',sans-serif;background:#FAF6F0;color:var(--text);min-hei
           <div class="calc-input-row">
             <select id="contractInput" style="flex:1;min-width:0;width:100%;padding:8px 10px;border:1px solid var(--rule);border-radius:6px;font-size:12.5px;font-weight:700;color:var(--navy);font-family:'Sora',sans-serif;background:var(--white);">
               <option value="indefinite" selected>Doba neurčitá</option>
-              <option value="fixed">Doba určitá</option>
+              <option value="fixed_1y">Doba určitá – najmenej 1 rok</option>
+              <option value="fixed_short">Doba určitá – kratšia ako 1 rok</option>
             </select>
           </div>
           <div class="calc-help" id="contractHelp">FSZ I. vyžaduje dobu neurčitú (str. 11 oznámenia)</div>
@@ -1630,7 +1631,7 @@ const FSZ_PRESETS = {
   other: { dur: 6, mentor: 2, ret: 4, fszI: true,
            help: 'Ostatní ZUoZ / MUoZ NEET: 6 mes. príspevok · 2 mes. mentoring · 4 mes. udržanie' },
   fsz2:  { dur: 6, mentor: 2, ret: 4, fszI: false,
-           help: 'FSZ II. (iná cieľová skupina – neaktívne osoby v HN): 6 · 2 · 4 mes.; zmluva min. 1 rok' }
+           help: 'FSZ II. (iná cieľová skupina – neaktívne osoby v HN): 6 · 2 · 4 mes.; zmluva min. 1 rok a 20 h týždenne' }
 };
 const SCHEME_RATE = { deminimis: 80, aid50: 50, aid75: 75 };
 
@@ -1773,14 +1774,17 @@ function readFinanceInputs() {
     if (!isNaN(capFull) && capFull === 0) capFull = 0;
   }
 
-  // Podmienky oprávnenosti – len pre FSZ I.
-  if (preset.fszI) {
-    if (contract !== 'indefinite')
-      blockers.push('Pracovný pomer musí byť uzatvorený <strong>na dobu neurčitú</strong> – zadaná je doba určitá (str. 11 oznámenia).');
-    if (!isNaN(agreed) && agreed > 0 && agreed < MIN_HOURS)
-      blockers.push('Rozsah pracovného pomeru musí byť <strong>najmenej 20 hodín týždenne</strong> – zadaných je ' +
-                    fmt2(agreed) + ' h (str. 11 oznámenia).');
-  }
+  // Podmienky oprávnenosti
+  //  FSZ I.  (Oznámenie č. 9/2026, str. 11): doba neurčitá, najmenej 20 h týždenne
+  //  FSZ II. (Oznámenie č. 2/2026, str. 8–9): doba najmenej 1 rok, najmenej 20 h týždenne
+  const src = preset.fszI ? 'str. 11 Oznámenia č. 9/2026' : 'str. 8–9 Oznámenia č. 2/2026 (FSZ II.)';
+  if (preset.fszI && contract !== 'indefinite')
+    blockers.push('Pracovný pomer musí byť uzatvorený <strong>na dobu neurčitú</strong> – zadaná je doba určitá (' + src + ').');
+  if (!preset.fszI && contract === 'fixed_short')
+    blockers.push('Pracovný pomer musí byť uzatvorený <strong>na dobu najmenej jedného roka</strong> – zadaná je doba kratšia (' + src + ').');
+  if (!isNaN(agreed) && agreed > 0 && agreed < MIN_HOURS)
+    blockers.push('Rozsah pracovného pomeru musí byť <strong>najmenej 20 hodín týždenne</strong> – zadaných je ' +
+                  fmt2(agreed) + ' h (' + src + ').');
 
   // Podmienka DNO – posudzuje sa k dnešnému dňu
   let dno = null;
@@ -1832,7 +1836,7 @@ function recalcTPP() {
   setText('pctHelp', f.official ? 'Podľa zvolenej schémy pomoci (' + f.pct + ' % CCP)' : 'Vlastná sadzba');
   setText('contractHelp', f.preset.fszI
     ? 'FSZ I. vyžaduje dobu neurčitú (str. 11 oznámenia)'
-    : 'FSZ II. pripúšťa dobu určitú min. 1 rok – posudzuje sa podľa samostatného oznámenia');
+    : 'FSZ II. vyžaduje dobu najmenej 1 rok – neurčitú alebo určitú (str. 8–9 Oznámenia č. 2/2026)');
 
   // Podmienka DNO
   const dnoEl = document.getElementById('dnoHelp');

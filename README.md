@@ -18,6 +18,7 @@ Pravidlá výpočtu podľa Oznámenia č. 9/2026/§54, Aktualizácie č. 8:
 - **Mzdový príspevok** = nižšia zo súm *sadzba × CCP* a *1 075,98 € × pomer úväzku*, zaokrúhlená nadol na eurocent (str. 12). Sadzba je 80 % pri de minimis, pri štátnej pomoci 50 % (znevýhodnený zamestnanec) alebo 75 % (zamestnanec so ZP).
 - **Maximum na mentora** = 322,79 € × pomer úväzku, zaokrúhlené nadol (str. 13–14). Suma je odvodená z priemernej mzdy v hospodárstve, **nie z mzdy prijímaného zamestnanca**, a počtom mentorovaných sa nenásobí. Uvádza sa ako orientačné maximum pri celých mesiacoch mentorovania.
 - **Podmienky FSZ I.** — pri zmluve na dobu určitú alebo pri rozsahu pod 20 hodín týždenne aplikácia zobrazí nesplnenú podmienku a odhad príspevku pozastaví (str. 11). Hranica sa posudzuje v hodinách, takže napríklad 18,75 h z 37,5 h ju nespĺňa.
+- **Podmienky FSZ II.** — podľa samostatného Oznámenia č. 2/2026 (str. 8–9) stačí zmluva na dobu najmenej 1 rok, minimum 20 hodín týždenne platí rovnako.
 - **Podmienka DNO** — najmenej 12 po sebe nasledujúcich mesiacov evidencie, vyhodnotená z dátumu začiatku evidencie k dnešnému dňu. Výsledok je *splnenie podmienky DNO*; oprávnenosť posudzuje úrad.
 - **CCP** = hrubá mzda × 136,2 % (odvody zamestnávateľa 36,2 %) — predpoklad modelu.
 
