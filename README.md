@@ -10,25 +10,43 @@ Interaktívna webová aplikácia, ktorá zamestnávateľovi prepočíta, koľko 
 
 ## Čo aplikácia počíta
 
-Po zadaní hrubej mzdy aplikácia okamžite prepočíta celkovú cenu práce (CCP), mesačný príspevok ÚPSVaR (80 % CCP so stropom 1 075,98 €/mes.), príspevok na mentora (3 mesiace, strop 322,79 €/mes.), celkové náklady zamestnávateľa za 15-mesačný horizont (9 mesiacov príspevku + 6 mesiacov povinného udržania pracovného miesta) a výslednú úsporu. Všetky parametre — percento, stropy, doby trvania — sú upraviteľné a zmeny sa okamžite premietajú do grafov a tabuliek.
+Zamestnávateľ zadá **cieľovú skupinu**, **schému pomoci**, **typ pracovnej zmluvy**, **dohodnutý a ustanovený týždenný pracovný čas** a **mesačnú hrubú mzdu pri tomto úväzku**. Aplikácia z toho okamžite prepočíta celkovú cenu práce (CCP), mesačný mzdový príspevok, maximum na mentora, náklady zamestnávateľa za celé obdobie podpory a udržania pracovného miesta a výslednú úsporu.
 
-Kalkulátor obsahuje štyri prednastavené scenáre:
+Pravidlá výpočtu podľa Oznámenia č. 9/2026/§54, Aktualizácie č. 8:
 
-| Preset | Príspevok | Mentoring | Udržanie PM |
+- **Pomer úväzku** = dohodnuté hodiny ÷ ustanovené hodiny. Mzda sa ním už ďalej nekráti — zadáva sa suma skutočne dohodnutá pre daný úväzok.
+- **Mzdový príspevok** = nižšia zo súm *sadzba × CCP* a *1 075,98 € × pomer úväzku*, zaokrúhlená nadol na eurocent (str. 12). Sadzba je 80 % pri de minimis, pri štátnej pomoci 50 % (znevýhodnený zamestnanec) alebo 75 % (zamestnanec so ZP).
+- **Maximum na mentora** = 322,79 € × pomer úväzku, zaokrúhlené nadol (str. 13–14). Suma je odvodená z priemernej mzdy v hospodárstve, **nie z mzdy prijímaného zamestnanca**, a počtom mentorovaných sa nenásobí. Uvádza sa ako orientačné maximum pri celých mesiacoch mentorovania.
+- **Podmienky FSZ I.** — pri zmluve na dobu určitú alebo pri rozsahu pod 20 hodín týždenne aplikácia zobrazí nesplnenú podmienku a odhad príspevku pozastaví (str. 11). Hranica sa posudzuje v hodinách, takže napríklad 18,75 h z 37,5 h ju nespĺňa.
+- **Podmienka DNO** — najmenej 12 po sebe nasledujúcich mesiacov evidencie, vyhodnotená z dátumu začiatku evidencie k dnešnému dňu. Výsledok je *splnenie podmienky DNO*; oprávnenosť posudzuje úrad.
+- **CCP** = hrubá mzda × 136,2 % (odvody zamestnávateľa 36,2 %) — predpoklad modelu.
+
+Doby podpory sa nastavia podľa zvolenej cieľovej skupiny; pri prepnutí zostane zadaná mzda aj hodiny:
+
+| Cieľová skupina | Príspevok | Mentoring | Udržanie PM |
 |---|---|---|---|
-| **Prioritný balík** (DNO, ISCED 0–2, OZP a 50+, ZUoZ bez PPPZ) | 9 mes. | 3 mes. | 6 mes. |
-| Ostatní ZUoZ / ostatní MUoZ NEET | 6 mes. | 2 mes. | 4 mes. |
-| NP FSZ II. (neaktívne osoby v hmotnej núdzi) | 6 mes. | 2 mes. | 4 mes. |
-| Schéma štátnej pomoci (nad strop de minimis) | 50 % CCP, 9 mes. | 3 mes. | 6 mes. |
+| **FSZ I. – prioritný balík** (DNO, ISCED 0–2, OZP a 50+, ZUoZ bez PPPZ) | 9 mes. | 3 mes. | 6 mes. |
+| FSZ I. – ostatní ZUoZ / ostatní MUoZ NEET | 6 mes. | 2 mes. | 4 mes. |
+| FSZ II. – neaktívne osoby v hmotnej núdzi (vlastné pravidlá) | 6 mes. | 2 mes. | 4 mes. |
+
+Aplikácia má dva režimy. **Podľa oznámenia** sú sadzba, strop a doby odvodené a uzamknuté, takže strop nemožno omylom vypnúť. **Voľná simulácia** povoľuje vlastné parametre a je v rozhraní zreteľne označená. Pri chýbajúcom alebo neplatnom vstupe sa výpočet pozastaví s vysvetlením.
+
+Kontrolné hodnoty (FSZ I., DNO, de minimis, doba neurčitá, ustanovených 40 h, celé mesiace):
+
+| Úväzok | Hrubá mzda | Príspevok / mes. | Príspevok za 9 mes. | Mentor max. / mes. | Mentor max. za 3 mes. |
+|---|---:|---:|---:|---:|---:|
+| 20 h · 50 % | 850 € | 537,99 € | 4 841,91 € | 161,39 € | 484,17 € |
+| 30 h · 75 % | 1 275 € | 806,98 € | 7 262,82 € | 242,09 € | 726,27 € |
+| 40 h · 100 % | 1 700 € | 1 075,98 € | 9 683,82 € | 322,79 € | 968,37 € |
 
 ![Interaktívny kalkulátor s upraviteľnými parametrami a rozpadom CCP](assets/02-kalkulacka.png)
 
 ## Obsah — 7 záložiek
 
 1. **Profil & oprávnenosť** — modelový profil uchádzačky a overenie podmienok podľa jednotlivých kategórií ZUoZ
-2. **Finančné prepočty** — interaktívny kalkulátor s rozpadom CCP a mesačným grafom nákladov
+2. **Finančné prepočty** — interaktívny kalkulátor s výberom cieľovej skupiny, schémy pomoci a úväzku v hodinách, kontrolou podmienok FSZ I., samostatnou kartou mentora, rozpadom CCP a mesačným grafom nákladov
 3. **Porovnanie skupín projektu** — náklady zamestnávateľa podľa kategórie uchádzača (DNO, ZUoZ, NEET, bez zvýhodnenia)
-4. **Skrátený úväzok: zamestnanec vs. študent** — porovnanie NP FSZ (0,5 FTE) s dohodou o brigádnickej práci študentov (DoBPŠ); obe hrubé mzdy aj odvodová odpočítateľná položka sú editovateľné, súčasťou je rozklad rozdielu na mzdovú a odvodovú zložku, bod zlomu kumulatívnych nákladov a SWOT analýza
+4. **Skrátený úväzok: zamestnanec vs. študent** — porovnanie NP FSZ s dohodou o brigádnickej práci študentov (DoBPŠ); používa **rovnaké výpočtové jadro** ako hlavný kalkulátor, takže pri rovnakých vstupoch dáva rovnaký príspevok aj maximum na mentora; obe hrubé mzdy, týždenné hodiny aj odvodová odpočítateľná položka sú editovateľné, súčasťou je rozklad rozdielu na mzdovú a odvodovú zložku, bod zlomu kumulatívnych nákladov a SWOT analýza
 5. **Postup pre zamestnávateľa** — 7 krokov od overenia oprávnenosti po udržanie pracovného miesta, s časovým harmonogramom
 6. **Práva & povinnosti** — prehľad záväzkov vrátane podmienok vrátenia príspevku
 7. **Zmeny 2026** — Aktualizácia č. 8, porovnanie s pôvodným znením 2024, história projektu a porovnanie NP FSZ I. vs NP FSZ II.
