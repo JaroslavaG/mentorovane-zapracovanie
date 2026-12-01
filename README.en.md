@@ -18,6 +18,7 @@ Calculation rules per Notice No. 9/2026/§54, Update No. 8:
 - **Wage subsidy** = the lower of *rate × TLC* and *€1,075.98 × working-time ratio*, rounded down to the nearest cent (p. 12). The rate is 80 % under de minimis; under the state aid scheme 50 % (disadvantaged worker) or 75 % (worker with a disability).
 - **Maximum mentor allowance** = €322.79 × working-time ratio, rounded down (pp. 13–14). The amount derives from the national average wage, **not from the hired employee's wage**, and is not multiplied by the number of mentees. It is shown as an indicative maximum for whole months of mentoring.
 - **FSZ I conditions** — a fixed-term contract or fewer than 20 hours a week shows the unmet condition and suspends the subsidy estimate (p. 11). The threshold is checked in hours, so e.g. 18.75 h out of 37.5 h does not meet it.
+- **FSZ II conditions** — under the separate Notice No. 2/2026 (pp. 8–9) a contract of at least one year is enough; the 20-hour weekly minimum applies equally.
 - **Long-term unemployment condition** — at least 12 consecutive months of registration, evaluated from the registration start date as of today. The result is shown as *condition met*; eligibility is decided by the Labour Office.
 - **TLC** = gross wage × 136.2 % (36.2 % employer contributions) — a model assumption.
 
@@ -35,9 +36,11 @@ Reference values (FSZ I, long-term unemployed, de minimis, open-ended contract, 
 
 | Working time | Gross wage | Subsidy / mo. | Subsidy over 9 mo. | Mentor max. / mo. | Mentor max. over 3 mo. |
 |---|---:|---:|---:|---:|---:|
-| 20 h · 50 % | €850 | €537.99 | €4,841.91 | €161.39 | €484.17 |
-| 30 h · 75 % | €1,275 | €806.98 | €7,262.82 | €242.09 | €726.27 |
-| 40 h · 100 % | €1,700 | €1,075.98 | €9,683.82 | €322.79 | €968.37 |
+| 20 h · 50 % | €800 | €537.99 | €4,841.91 | €161.39 | €484.17 |
+| 30 h · 75 % | €1,200 | €806.98 | €7,262.82 | €242.09 | €726.27 |
+| 40 h · 100 % | €1,600 | €1,075.98 | €9,683.82 | €322.79 | €968.37 |
+
+In all three cases the pro-rated cap applies, so the subsidy is the same at any higher wage — from €988 on a full-time contract. A lower wage therefore does not reduce the subsidy; it only raises the share of costs covered. The calculator defaults to €1,600, which can be changed freely.
 
 ![Interactive calculator with editable parameters and labour cost breakdown](assets/02-kalkulacka.png)
 
@@ -55,7 +58,7 @@ Reference values (FSZ I, long-term unemployed, de minimis, open-ended contract, 
 
 ![Part-time comparison with a student worker, cumulative cost break-even](assets/04-skrateny-uvazok.png)
 
-> **Why the wages are editable:** comparing an experienced employee at €850 with a student at €700 means more than half of the cost gap comes from the wage level itself, not from the employment form or the end of the subsidy. At different wages the cumulative break-even lands at month 15; at an equal wage of €850 it moves out to roughly month 31. The module therefore splits the gap into both components and offers a button to equalise the wages, isolating the genuine effect of the programme.
+> **Why the wages are editable:** comparing an experienced employee at €800 with a student at €700 means almost half of the cost gap after the subsidy ends (45 %) comes from the wage level itself, not from the employment form or the end of the subsidy. At different wages the cumulative break-even lands at month 18; at an equal wage of €800 it moves out to roughly month 33. The module therefore splits the gap into both components and offers a button to equalise the wages, isolating the genuine effect of the programme.
 
 ### More views
 

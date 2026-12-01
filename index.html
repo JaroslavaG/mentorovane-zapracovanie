@@ -158,6 +158,7 @@ body{font-family:'Inter',sans-serif;background:#FAF6F0;color:var(--text);min-hei
 .card-title{font-family:'Sora',sans-serif;font-size:14px;font-weight:700;color:var(--navy);margin-bottom:16px;padding-bottom:10px;border-bottom:1px solid var(--slate);}
 .card-subtitle{font-size:11.5px;color:var(--text-muted);margin-top:-10px;margin-bottom:16px;line-height:1.6;}
 .card-grid{display:grid;gap:16px;}
+.card-grid>*{min-width:0;} /* grafy nesmú roztiahnuť stĺpec mriežky nad šírku obrazovky */
 .grid-2{grid-template-columns:1fr 1fr;}
 .grid-3{grid-template-columns:1fr 1fr 1fr;}
 .grid-4{grid-template-columns:repeat(4,1fr);}
@@ -349,7 +350,7 @@ body{font-family:'Inter',sans-serif;background:#FAF6F0;color:var(--text);min-hei
 <div class="top-header">
   <div class="logo">ÚPSVaR · <span>NP Finančné stimuly pre zamestnanosť</span> · Mentorované zapracovanie</div>
   <div class="header-right">
-    <div class="badge-date">📅 21. august 2026 · Pripravila: <a href="https://www.linkedin.com/in/jaroslava-guspanova/" target="_blank">Ing. Jaroslava Guspanová</a></div>
+    <div class="badge-date">📅 1. december 2026 · Pripravila: <a href="https://www.linkedin.com/in/jaroslava-guspanova/" target="_blank">Ing. Jaroslava Guspanová</a></div>
     <a class="badge-eu" href="https://european-social-fund-plus.ec.europa.eu/sk/co-je-esf" target="_blank" rel="noopener">ESF+ · Program Slovensko 2021–2027</a>
   </div>
 </div>
@@ -363,7 +364,7 @@ body{font-family:'Inter',sans-serif;background:#FAF6F0;color:var(--text);min-hei
   </div>
   <div class="hero-stats">
     <div class="hstat">
-      <div class="hstat-num" id="hero-contrib-total">9 684 €</div>
+      <div class="hstat-num" id="hero-contrib-total">9 684 €</div>
       <div class="hstat-label">Max. príspevok<br>ÚPSVaR celkom</div>
     </div>
     <div class="hstat">
@@ -371,7 +372,7 @@ body{font-family:'Inter',sans-serif;background:#FAF6F0;color:var(--text);min-hei
       <div class="hstat-label">Príspevok<br>na mzdu</div>
     </div>
     <div class="hstat">
-      <div class="hstat-num" id="hero-savings-pct">28 %</div>
+      <div class="hstat-num" id="hero-savings-pct">30 %</div>
       <div class="hstat-label">Úspora nákladov<br>za <span id="hero-horizon">15</span> mesiacov</div>
     </div>
     <div class="hstat">
@@ -383,11 +384,11 @@ body{font-family:'Inter',sans-serif;background:#FAF6F0;color:var(--text);min-hei
 
 <!-- STICKY CONDENSED STATS (appears once hero scrolls out of view) -->
 <div class="sticky-stats">
-  <span class="ss-item"><span class="ss-val" id="ss-contrib">9 684 €</span><span class="ss-label">príspevok</span></span>
+  <span class="ss-item"><span class="ss-val" id="ss-contrib">9 684 €</span><span class="ss-label">príspevok</span></span>
   <span class="ss-sep">·</span>
   <span class="ss-item ss-extra"><span class="ss-val" id="ss-dur">9 mes.</span><span class="ss-label">na mzdu</span></span>
   <span class="ss-sep ss-extra">·</span>
-  <span class="ss-item"><span class="ss-val" id="ss-savings">28 %</span><span class="ss-label">úspora</span></span>
+  <span class="ss-item"><span class="ss-val" id="ss-savings">30 %</span><span class="ss-label">úspora</span></span>
   <span class="ss-sep ss-extra">·</span>
   <span class="ss-item ss-extra"><span class="ss-val rose" id="ss-mentor">3 mes.</span><span class="ss-label">mentor</span></span>
 </div>
@@ -406,7 +407,7 @@ body{font-family:'Inter',sans-serif;background:#FAF6F0;color:var(--text);min-hei
   <div class="status-chip">Rodič malých detí</div>
   <div class="status-chip">Prioritná kategória ZUoZ</div>
   <div class="status-alert">✓ Oprávnená uchádzačka – najvyšší balík podpory</div>
-  <div class="status-note">Pozícia (príklad): Finančný kontrolór · Brutto: 1 700 €/mes.</div>
+  <div class="status-note">Pozícia (príklad): Finančný kontrolór · Brutto (modelové, upraviteľné v kalkulačke): <span id="prof-brutto">1 600</span> €/mes.</div>
 </div>
 
 <!-- O AUTORKE -->
@@ -456,7 +457,7 @@ body{font-family:'Inter',sans-serif;background:#FAF6F0;color:var(--text);min-hei
           </div>
           <div class="tl-item">
             <div class="tl-dot red"></div>
-            <div class="tl-period">10/2023 – <span id="evid-end">august 2026</span> <strong>(<span id="evid-months">34</span> mesiacov)</strong></div>
+            <div class="tl-period">10/2023 – <span id="evid-end">december 2026</span> <strong>(<span id="evid-months">38</span> mesiacov)</strong></div>
             <div class="tl-content"><strong>Evidovaná na ÚPSVaR Košice</strong> – dlhodobá nezamestnanosť (definícia: evidencia <strong>najmenej 12 po sebe nasledujúcich mesiacov</strong>). Súbežne: 13 certifikovaných kurzov (Power BI, SQL, SAP, AI agenti, finančná analýza…)</div>
           </div>
           <div class="tl-item">
@@ -476,7 +477,7 @@ body{font-family:'Inter',sans-serif;background:#FAF6F0;color:var(--text);min-hei
           </div>
           <div class="elig-block yes">
             <div class="elig-title">✅ Overené z primárneho zdroja</div>
-            <div class="elig-text">Tieto hodnoty sú prevzaté priamo z oficiálneho dokumentu „Oznámenie č. 9/2026/§54, Aktualizácia č. 8" (ÚPSVaR, účinnosť od 14. 7. 2026), nie z odhadu. Strop 1 075,98 €/mes. predstavuje 50 % CCP počítanej z priemernej mzdy v hospodárstve SR (I.–III. Q 2025) a uplatní sa v jej prípade s istotou, pretože 80 % jej vlastnej CCP (~1 852 €) ho prekračuje.</div>
+            <div class="elig-text">Tieto hodnoty sú prevzaté priamo z oficiálneho dokumentu „Oznámenie č. 9/2026/§54, Aktualizácia č. 8" (ÚPSVaR, účinnosť od 14. 7. 2026), nie z odhadu. Strop 1 075,98 €/mes. predstavuje 50 % CCP počítanej z priemernej mzdy v hospodárstve SR (I.–III. Q 2025) Pri plnom úväzku sa uplatní pri <strong>každej hrubej mzde od 988 €</strong>, pretože 80 % CCP ho vtedy prekračuje – nižšia mzda teda príspevok nezmenší.</div>
           </div>
           <div class="elig-block yes">
             <div class="elig-title">✅ Rodič malých detí – § 8 ods. 1 písm. i)</div>
@@ -578,14 +579,14 @@ body{font-family:'Inter',sans-serif;background:#FAF6F0;color:var(--text);min-hei
         <br>
         • V rámci <strong>schémy štátnej pomoci</strong> (ak firma prekročila strop de minimis) je intenzita nižšia: max. <strong>50 % CCP</strong> pri znevýhodnenom zamestnancovi, <strong>75 % CCP</strong> pri zamestnancovi so zdravotným postihnutím
         <br><br>
-        <strong>Pre Jaroslavu (brutto 1 700 €):</strong> CCP ≈ 2 315 €, 80 % CCP ≈ 1 852 € → presahuje strop → príspevok = <strong>1 075,98 €/mes. po 9 mesiacov</strong> (strop sa uplatní s istotou, nezávisle od presnej sadzby odvodov). Hodnoty nižšie sú nastavené na tento overený default.
+        <strong>Pri plnom úväzku platí strop pri každej hrubej mzde od 988 €</strong> (80 % CCP ho vtedy prekračuje). Zníženie mzdy preto príspevok nezmenší – dotácia zostáva <strong>1 075,98 €/mes. po 9 mesiacov</strong>, len pokryje väčšiu časť nákladov. Pre zadanú hrubú mzdu <strong><span id="fin-brutto">1 600</span> €</strong> je CCP ≈ <span id="fin-ccp">2 179</span> € a 80 % CCP ≈ <span id="fin-80">1 743</span> € → mesačný príspevok <strong><span id="fin-sub">1 075,98</span> €</strong> (<span id="fin-capnote">limitovaný stropom</span>). Mzdu môžete ľubovoľne zmeniť v kalkulačke nižšie.
       </div>
     </div>
 
     <!-- INTERACTIVE BRUTTO INPUT -->
     <div class="card" id="calc-controls" style="margin-bottom:16px;background:var(--sky-pale);border-color:var(--sky);">
-      <div style="font-weight:700;font-size:13px;color:var(--steel);margin-bottom:4px;">💶 Interaktívny prepočet pre plný úväzok (TPP)</div>
-      <div style="font-size:11px;color:var(--text-muted);line-height:1.5;margin-bottom:4px;">Predvolené hodnoty zodpovedajú <strong>Aktualizácii č. 8</strong> (účinnosť 14. 7. 2026) pre prioritný balík vrátane DNO. Všetky polia sú upraviteľné – zmeny sa prejavia okamžite aj na záložke „Porovnanie skupín projektu".</div>
+      <div style="font-weight:700;font-size:13px;color:var(--steel);margin-bottom:4px;">💶 Interaktívny prepočet príspevku (plný aj skrátený úväzok)</div>
+      <div style="font-size:11px;color:var(--text-muted);line-height:1.5;margin-bottom:4px;">Predvolené hodnoty zodpovedajú <strong>Aktualizácii č. 8</strong> (účinnosť 14. 7. 2026) pre prioritný balík vrátane DNO. V režime <strong>podľa oznámenia</strong> sa sadzba, strop a doby odvodia automaticky z cieľovej skupiny, schémy a úväzku; upraviteľné sú vo <strong>voľnej simulácii</strong>. Zmeny sa prejavia okamžite aj na záložke „Porovnanie skupín projektu".</div>
 
       <!-- Režim výpočtu -->
       <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px;">
@@ -625,7 +626,8 @@ body{font-family:'Inter',sans-serif;background:#FAF6F0;color:var(--text);min-hei
           <div class="calc-input-row">
             <select id="contractInput" style="flex:1;min-width:0;width:100%;padding:8px 10px;border:1px solid var(--rule);border-radius:6px;font-size:12.5px;font-weight:700;color:var(--navy);font-family:'Sora',sans-serif;background:var(--white);">
               <option value="indefinite" selected>Doba neurčitá</option>
-              <option value="fixed">Doba určitá</option>
+              <option value="fixed_1y">Doba určitá – najmenej 1 rok</option>
+              <option value="fixed_short">Doba určitá – kratšia ako 1 rok</option>
             </select>
           </div>
           <div class="calc-help" id="contractHelp">FSZ I. vyžaduje dobu neurčitú (str. 11 oznámenia)</div>
@@ -650,7 +652,7 @@ body{font-family:'Inter',sans-serif;background:#FAF6F0;color:var(--text);min-hei
         <div class="calc-field">
           <label for="bruttoInput">Mesačná hrubá mzda pri zadanom úväzku</label>
           <div class="calc-input-row">
-            <input type="number" id="bruttoInput" value="1700" min="0" max="15000" step="10">
+            <input type="number" id="bruttoInput" value="1600" min="0" max="15000" step="10">
             <span class="calc-unit">€/mes.</span>
           </div>
           <div class="calc-help">Suma skutočne dohodnutá za tento úväzok – ďalej sa už nekráti</div>
@@ -725,15 +727,15 @@ body{font-family:'Inter',sans-serif;background:#FAF6F0;color:var(--text);min-hei
 
     <div class="card-grid grid-4" style="margin-bottom:16px;">
       <div class="metric gold">
-        <div class="metric-val" id="m-ccp">2 315 €</div>
-        <div class="metric-label">Celková cena práce (CCP)<br>za mesiac (brutto <span id="m-ccp-brutto">1 700</span> €)</div>
+        <div class="metric-val" id="m-ccp">2 179 €</div>
+        <div class="metric-label">Celková cena práce (CCP)<br>za mesiac (brutto <span id="m-ccp-brutto">1 600</span> €)</div>
       </div>
       <div class="metric teal">
-        <div class="metric-val" id="m-contribution">1 075,98 €</div>
+        <div class="metric-val" id="m-contribution">1 075,98 €</div>
         <div class="metric-label">Mesačný mzdový príspevok<br>(sadzba <span id="m-rate">80</span> % CCP · úväzok <span id="m-ratio">100,0</span> %<span id="m-contribution-capnote">, strop 1 075,98 €/mes.</span>)</div>
       </div>
       <div class="metric gold">
-        <div class="metric-val" id="m-contribution-total">9 684 €</div>
+        <div class="metric-val" id="m-contribution-total">9 683,82 €</div>
         <div class="metric-label">Príspevok na mzdu celkom<br>(<span id="m-contribution-total-months">9</span> mes. × <span id="m-contribution-total-pct">46,47 (efekt.)</span> % CCP)</div>
       </div>
       <div class="metric rose">
@@ -747,19 +749,19 @@ body{font-family:'Inter',sans-serif;background:#FAF6F0;color:var(--text);min-hei
         <div class="card-title">Výpočet CCP – základ pre príspevok</div>
         <div class="calc-row">
           <div class="calc-label">Hrubá mzda (brutto)</div>
-          <div class="calc-value" id="calc-brutto">1 700,00 €</div>
+          <div class="calc-value" id="calc-brutto">1 600,00 €</div>
         </div>
         <div class="calc-row">
           <div class="calc-label">Odvody zamestnávateľa – sociálne (~25,2 %)</div>
-          <div class="calc-value" id="calc-social">428,40 €</div>
+          <div class="calc-value" id="calc-social">403,20 €</div>
         </div>
         <div class="calc-row">
           <div class="calc-label">Odvody zamestnávateľa – zdravotné (11 %)</div>
-          <div class="calc-value" id="calc-health">187,00 €</div>
+          <div class="calc-value" id="calc-health">176,00 €</div>
         </div>
         <div class="calc-row" style="border-top:2px solid var(--navy);margin-top:4px;padding-top:12px;">
           <div class="calc-label"><strong>Celková cena práce (CCP)</strong></div>
-          <div class="calc-value positive"><strong id="calc-ccp-total">2 315,40 € ≈ 2 315 €</strong></div>
+          <div class="calc-value positive"><strong id="calc-ccp-total">2 179,20 € ≈ 2 179 €</strong></div>
         </div>
         <div class="disclaimer" style="margin-top:12px;"><strong>Predpoklad modelu:</strong> odvody zamestnávateľa 36,2 % (sociálne 25,2 % + zdravotné 11 %), sadzba platná pre rok 2026. Skutočná výška závisí od individuálnych podmienok. CCP sa počíta zo zadanej mesačnej hrubej mzdy pri zadanom úväzku – mzda sa pomerom úväzku už ďalej nekráti. Pomerne sa kráti <strong>mzdový strop a maximum na mentora</strong>.</div>
       </div>
@@ -768,31 +770,31 @@ body{font-family:'Inter',sans-serif;background:#FAF6F0;color:var(--text);min-hei
         <div class="card-title">Náklady zamestnávateľa – <span id="horizon-total">15</span> mesiacov (<span id="cost-period-label">9 + 6</span>)</div>
         <div class="calc-row">
           <div class="calc-label">Mes. 1–<span id="lbl-dur-1">9</span>: CCP minus príspevok ÚPSVaR (<span id="lbl-pct-1">46,47</span> %<span id="lbl-cap-note-1">, strop 1 075,98 €</span>)</div>
-          <div class="calc-value positive" id="calc-cost-1-12-monthly">1 239 €/mes.</div>
+          <div class="calc-value positive" id="calc-cost-1-12-monthly">1 103 €/mes.</div>
         </div>
         <div class="calc-row">
           <div class="calc-label">Celkom mes. 1–<span id="lbl-dur-2">9</span></div>
-          <div class="calc-value positive" id="calc-cost-1-12-total">11 155 €</div>
+          <div class="calc-value positive" id="calc-cost-1-12-total">9 929 €</div>
         </div>
         <div class="calc-row">
           <div class="calc-label">Mes. <span id="lbl-dur-3">10</span>–<span id="lbl-dur-4b">15</span>: udržanie PM (bez príspevku)</div>
-          <div class="calc-value" id="calc-cost-13-18-monthly">2 315 €/mes.</div>
+          <div class="calc-value" id="calc-cost-13-18-monthly">2 179 €/mes.</div>
         </div>
         <div class="calc-row">
           <div class="calc-label">Celkom mes. <span id="lbl-dur-4">10</span>–<span id="lbl-dur-4c">15</span></div>
-          <div class="calc-value" id="calc-cost-13-18-total">13 892 €</div>
+          <div class="calc-value" id="calc-cost-13-18-total">13 075 €</div>
         </div>
         <div class="calc-row" style="border-top:2px solid var(--teal);margin-top:4px;padding-top:12px;">
           <div class="calc-label"><strong>SPOLU <span id="lbl-horizon-2">15</span> mesiacov (reálne náklady)</strong></div>
-          <div class="calc-value positive"><strong id="calc-total-18mo">25 047 €</strong></div>
+          <div class="calc-value positive"><strong id="calc-total-18mo">23 004 €</strong></div>
         </div>
         <div class="calc-row">
           <div class="calc-label">Bez príspevku (bežný zamestnanec)</div>
-          <div class="calc-value negative" id="calc-without-subsidy">34 731 €</div>
+          <div class="calc-value negative" id="calc-without-subsidy">32 688 €</div>
         </div>
         <div class="calc-row" style="border-top:2px solid var(--gold);margin-top:4px;padding-top:12px;">
           <div class="calc-label"><strong>🎯 Úspora zamestnávateľa</strong></div>
-          <div class="calc-value positive"><strong id="calc-savings">9 684 € (28 %)</strong></div>
+          <div class="calc-value positive"><strong id="calc-savings">9 684 € (30 %)</strong></div>
         </div>
       </div>
     </div>
@@ -833,14 +835,14 @@ body{font-family:'Inter',sans-serif;background:#FAF6F0;color:var(--text);min-hei
   <div class="panel" id="panel-compare">
     <div class="card" style="margin-bottom:16px;">
       <div class="card-title">Porovnanie scenárov zamestnania jednotlivých skupín projektu</div>
-      <div class="card-subtitle">Celkové náklady zamestnávateľa za <span id="cmp-horizon-1">15</span> mesiacov pri rovnakej hrubej mzde (<strong id="cmp-brutto-1">1 700 €</strong>), v závislosti od kategórie uchádzača podľa NP Finančné stimuly pre zamestnanosť (Oznámenie č. 9/2026, Aktualizácia č. 8).</div>
+      <div class="card-subtitle">Celkové náklady zamestnávateľa za <span id="cmp-horizon-1">15</span> mesiacov pri rovnakej hrubej mzde (<strong id="cmp-brutto-1">1 600 €</strong>), v závislosti od kategórie uchádzača podľa NP Finančné stimuly pre zamestnanosť (Oznámenie č. 9/2026, Aktualizácia č. 8).</div>
       <div class="chart-wrap" style="height:320px;">
         <canvas id="chartCompare"></canvas>
       </div>
     </div>
 
     <div class="card">
-      <div class="card-title">Porovnávacia tabuľka – všetky scenáre (brutto <strong id="cmp-brutto-2">1 700 €</strong>, <span id="cmp-horizon-2">15</span> mesiacov)</div>
+      <div class="card-title">Porovnávacia tabuľka – všetky scenáre (brutto <strong id="cmp-brutto-2">1 600 €</strong>, <span id="cmp-horizon-2">15</span> mesiacov)</div>
       <table class="data-table">
         <thead><tr>
           <th>Scenár</th><th>Kategória</th><th>Mes. príspevku</th><th>Príspevok ÚPSVaR</th><th>Náklad firmy / <span id="cmp-horizon-3">15</span> mes.</th><th>Úspora vs. bežný</th><th>Udržanie PM</th>
@@ -850,27 +852,27 @@ body{font-family:'Inter',sans-serif;background:#FAF6F0;color:var(--text);min-hei
             <td>🏆 <strong>Jaroslava Guspanová</strong></td>
             <td><span class="tag-green">DNO · priorita</span></td>
             <td><strong id="cmp-j-months">9 mes.</strong></td>
-            <td><strong id="cmp-j-contrib">9 684 €</strong></td>
-            <td><strong id="cmp-j-cost">25 047 €</strong></td>
-            <td><strong class="tag-green" id="cmp-j-savings">9 684 € (28 %)</strong></td>
+            <td><strong id="cmp-j-contrib">9 684 €</strong></td>
+            <td><strong id="cmp-j-cost">23 004 €</strong></td>
+            <td><strong class="tag-green" id="cmp-j-savings">9 684 € (30 %)</strong></td>
             <td id="cmp-j-retention">6 mes.</td>
           </tr>
           <tr>
             <td>Uchádzač – iná ZUoZ</td>
             <td><span class="tag-gold">Ostatní ZUoZ</span></td>
             <td>6 mes.</td>
-            <td id="cmp-zuoz-contrib">6 456 €</td>
-            <td id="cmp-zuoz-cost">28 275 €</td>
-            <td><span class="tag-gold" id="cmp-zuoz-savings">6 456 € (19 %)</span></td>
+            <td id="cmp-zuoz-contrib">6 456 €</td>
+            <td id="cmp-zuoz-cost">26 232 €</td>
+            <td><span class="tag-gold" id="cmp-zuoz-savings">6 456 € (20 %)</span></td>
             <td>4 mes.</td>
           </tr>
           <tr>
             <td>Mladý uchádzač (NEET &lt;30)</td>
             <td><span class="tag-gold">Mladí NEET</span></td>
             <td>6 mes.</td>
-            <td id="cmp-neet-contrib">6 456 €</td>
-            <td id="cmp-neet-cost">28 275 €</td>
-            <td><span class="tag-gold" id="cmp-neet-savings">6 456 € (19 %)</span></td>
+            <td id="cmp-neet-contrib">6 456 €</td>
+            <td id="cmp-neet-cost">26 232 €</td>
+            <td><span class="tag-gold" id="cmp-neet-savings">6 456 € (20 %)</span></td>
             <td>4 mes.</td>
           </tr>
           <tr>
@@ -878,7 +880,7 @@ body{font-family:'Inter',sans-serif;background:#FAF6F0;color:var(--text);min-hei
             <td><span class="tag-gray">Bez zvýhodn.</span></td>
             <td>0 mes.</td>
             <td>0 €</td>
-            <td id="cmp-absolvent-cost">34 731 €</td>
+            <td id="cmp-absolvent-cost">32 688 €</td>
             <td><span class="tag-red">0 € (0 %)</span></td>
             <td>—</td>
           </tr>
@@ -887,7 +889,7 @@ body{font-family:'Inter',sans-serif;background:#FAF6F0;color:var(--text);min-hei
             <td><span class="tag-red">Neoprávnený</span></td>
             <td>0 mes.</td>
             <td>0 €</td>
-            <td id="cmp-bezny-cost">34 731 €</td>
+            <td id="cmp-bezny-cost">32 688 €</td>
             <td><span class="tag-red">0 € (0 %)</span></td>
             <td>—</td>
           </tr>
@@ -896,7 +898,7 @@ body{font-family:'Inter',sans-serif;background:#FAF6F0;color:var(--text);min-hei
 
       <div style="margin-top:20px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;">
         <div class="metric teal">
-          <div class="metric-val" id="cmp-extra-savings">3 228 €</div>
+          <div class="metric-val" id="cmp-extra-savings">3 228 €</div>
           <div class="metric-label">Extra úspora Jaroslava<br>vs. iný ZUoZ</div>
         </div>
         <div class="metric gold">
@@ -904,7 +906,7 @@ body{font-family:'Inter',sans-serif;background:#FAF6F0;color:var(--text);min-hei
           <div class="metric-label">Príspevok Jaroslavy<br>vs. ostatní ZUoZ</div>
         </div>
         <div class="metric teal">
-          <div class="metric-val" id="cmp-savings-pct-2">28 %</div>
+          <div class="metric-val" id="cmp-savings-pct-2">30 %</div>
           <div class="metric-label">Reálnych nákladov<br>ušetria za <span id="cmp-horizon-4">15</span> mes.</div>
         </div>
       </div>
@@ -938,7 +940,7 @@ body{font-family:'Inter',sans-serif;background:#FAF6F0;color:var(--text);min-hei
         <div class="calc-field">
           <label>Jaroslava – hrubá mzda pri zadanom úväzku</label>
           <div class="calc-input-row">
-            <input type="number" id="ptJaroBrutto" value="850" min="0" step="10">
+            <input type="number" id="ptJaroBrutto" value="800" min="0" step="10">
             <span class="calc-label">€/mes.</span>
           </div>
           <div class="calc-help">Pracovný pomer · odvody zamestnávateľa 36,2 % (predpoklad modelu)</div>
@@ -957,7 +959,7 @@ body{font-family:'Inter',sans-serif;background:#FAF6F0;color:var(--text);min-hei
             <input type="number" id="ptStandardHours" value="40" min="0.25" max="80" step="0.25">
             <span class="calc-label">h/týž.</span>
           </div>
-          <div class="calc-help">Pomer úväzku = <strong id="pt-ratio-out">50,0 %</strong></div>
+          <div class="calc-help">Pomer úväzku = <strong id="pt-ratio-out">50,00 %</strong></div>
         </div>
         <div class="calc-field">
           <label>Študent – hrubá mzda (DoBPŠ)</label>
@@ -980,20 +982,20 @@ body{font-family:'Inter',sans-serif;background:#FAF6F0;color:var(--text);min-hei
       <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px;">
         <button onclick="ptEqualise();"
           style="font-size:10.5px;font-weight:600;color:var(--teal);background:var(--teal-light);border:1px solid #C9DDF2;border-radius:6px;padding:8px 12px;cursor:pointer;">⚖️ Zrovnať mzdy – izolovať čistý efekt NP FSZ</button>
-        <button onclick="document.getElementById('ptJaroBrutto').value=850;document.getElementById('ptStudBrutto').value=700;recalcPT();"
-          style="font-size:10.5px;font-weight:500;color:var(--blue-accent);background:var(--white);border:1px solid var(--rule);border-radius:6px;padding:8px 12px;cursor:pointer;">↩️ Späť na trhový scenár (850 € vs. 700 €)</button>
+        <button onclick="document.getElementById('ptJaroBrutto').value=800;document.getElementById('ptStudBrutto').value=700;recalcPT();"
+          style="font-size:10.5px;font-weight:500;color:var(--blue-accent);background:var(--white);border:1px solid var(--rule);border-radius:6px;padding:8px 12px;cursor:pointer;">↩️ Späť na trhový scenár (800 € vs. 700 €)</button>
       </div>
 
       <div class="profile-compare" style="margin-top:16px;">
         <div class="profile-card jara">
           <div class="profile-name">👩‍💼 Jaroslava (NP FSZ, 0,5 FTE)</div>
           <div class="profile-role">Asistentka controllingu · 20 h/týždeň · DNO</div>
-          <div class="profile-row"><span>Hrubá mzda</span><span id="pt-j-brutto">850,00 €/mes.</span></div>
-          <div class="profile-row"><span>Celková cena práce (CCP)</span><span id="pt-j-ccp">1 157,70 €/mes.</span></div>
+          <div class="profile-row"><span>Hrubá mzda</span><span id="pt-j-brutto">800,00 €/mes.</span></div>
+          <div class="profile-row"><span>Celková cena práce (CCP)</span><span id="pt-j-ccp">1 089,60 €/mes.</span></div>
           <div class="profile-row"><span>Mzdový strop pri tomto úväzku</span><span id="pt-j-cap">537,99 €/mes.</span></div>
           <div class="profile-row"><span>Mzdový príspevok ÚPSVaR (mes. 1–9)</span><span id="pt-j-sub">537,99 €/mes.</span></div>
-          <div class="profile-row"><span>Náklad firmy (mes. 1–9)</span><span id="pt-j-m1">619,71 €/mes.</span></div>
-          <div class="profile-row"><span>Náklad firmy (mes. 10–15, udržanie)</span><span id="pt-j-m2">1 157,70 €/mes.</span></div>
+          <div class="profile-row"><span>Náklad firmy (mes. 1–9)</span><span id="pt-j-m1">551,61 €/mes.</span></div>
+          <div class="profile-row"><span>Náklad firmy (mes. 10–15, udržanie)</span><span id="pt-j-m2">1 089,60 €/mes.</span></div>
           <div class="profile-row"><span>Maximum na mentora (3 mes., 322,79 € × úväzok)</span><span id="pt-j-mentor">161,39 €/mes.</span></div>
           <div class="profile-row"><span>Záväzok zamestnávateľa</span><span>doba neurčitá + 6 mes. udržanie</span></div>
         </div>
@@ -1018,11 +1020,11 @@ body{font-family:'Inter',sans-serif;background:#FAF6F0;color:var(--text);min-hei
       </div>
       <table class="data-table">
         <tbody>
-          <tr><td>Náklad na Jaroslavu (CCP)</td><td style="text-align:right;" id="pt-d-jaro">1 157,70 €</td></tr>
+          <tr><td>Náklad na Jaroslavu (CCP)</td><td style="text-align:right;" id="pt-d-jaro">1 089,60 €</td></tr>
           <tr><td>Náklad na študenta (CCP)</td><td style="text-align:right;" id="pt-d-stud">816,10 €</td></tr>
-          <tr class="highlight"><td><strong>Celkový mesačný rozdiel</strong></td><td style="text-align:right;" id="pt-d-total"><strong>341,60 €</strong></td></tr>
-          <tr><td>→ z toho <strong>vyššia hrubá mzda</strong> (mzdová politika, nie projekt)</td><td style="text-align:right;" id="pt-d-wage">184,20 € (54 %)</td></tr>
-          <tr><td>→ z toho <strong>forma zamestnania</strong> (pracovný pomer vs. dohoda)</td><td style="text-align:right;" id="pt-d-form">157,40 € (46 %)</td></tr>
+          <tr class="highlight"><td><strong>Celkový mesačný rozdiel</strong></td><td style="text-align:right;" id="pt-d-total"><strong>273,50 €</strong></td></tr>
+          <tr><td>→ z toho <strong>vyššia hrubá mzda</strong> (mzdová politika, nie projekt)</td><td style="text-align:right;" id="pt-d-wage">122,80 € (45 %)</td></tr>
+          <tr><td>→ z toho <strong>forma zamestnania</strong> (pracovný pomer vs. dohoda)</td><td style="text-align:right;" id="pt-d-form">150,70 € (55 %)</td></tr>
         </tbody>
       </table>
       <div class="disclaimer" id="pt-d-note">
@@ -1082,12 +1084,12 @@ body{font-family:'Inter',sans-serif;background:#FAF6F0;color:var(--text);min-hei
             <div class="swot-box w">
               <div class="swot-label">SLABÉ STRÁNKY</div>
               <div class="swot-item">Vyššia "papierová" hrubá mzda</div>
-              <div class="swot-item">Po 9. mesiaci vyšší mesačný náklad ako pri brigádnikovi (pri rovnakej mzde 850 € je rozdiel ~157 €/mes.)</div>
+              <div class="swot-item">Po 9. mesiaci vyšší mesačný náklad ako pri brigádnikovi (pri rovnakej mzde 800 € je rozdiel ~151 €/mes.)</div>
               <div class="swot-item">Administratívna záťaž žiadosti o príspevok</div>
             </div>
             <div class="swot-box o">
               <div class="swot-label">PRÍLEŽITOSTI</div>
-              <div class="swot-item">28 % úspora počas 9-mesačného príspevku → priestor na zaškolenie</div>
+              <div class="swot-item">Úspora <span class="swot-savings">30 %</span> nákladov pri plnom úväzku → priestor na zaškolenie</div>
               <div class="swot-item">Budovanie dlhodobej inštitucionálnej znalosti</div>
               <div class="swot-item">Pozitívny employer branding (spol. zodpovednosť)</div>
             </div>
@@ -1135,9 +1137,9 @@ body{font-family:'Inter',sans-serif;background:#FAF6F0;color:var(--text);min-hei
     <div class="card">
       <div class="card-title">🎯 Celkové zhrnutie a odporúčanie</div>
       <div style="font-size:12.5px;color:var(--text-mid);line-height:1.8;">
-        <p style="margin-bottom:10px;">Z čisto <strong>nákladového</strong> pohľadu na 20 h/týždeň platí: počas <strong>prvých 9 mesiacov</strong> (trvanie príspevku podľa Aktualizácie č. 8) je zamestnanie Jaroslavy v rámci NP FSZ jednoznačne lacnejšie – náklad firmy je <strong>približne 1,3× nižší</strong> ako pri študentovi (620 € vs. 816 €/mes. v trhovom scenári), čo predstavuje úsporu ~1 768 € za 9 mesiacov. Po skončení príspevku, počas povinného udržania PM, sa výhoda obracia.<br><br><strong>Kľúčové upozornenie k interpretácii:</strong> v trhovom scenári porovnávame Jaroslavu pri 850 € s brigádnikom pri 700 €, takže <strong>viac ako polovicu</strong> mesačného rozdielu po 9. mesiaci (184 € z 342 €, t. j. 54 %) spôsobuje <strong>jednoducho vyššia hrubá mzda</strong>, nie forma zamestnania ani ukončenie dotácie. Kumulatívny priesečník preto v tomto scenári vychádza už na <strong>15. mesiac</strong>. Ak obom priradíme <strong>rovnakú hrubú mzdu 850 €</strong>, rozdiel klesne na 157 €/mes. a priesečník sa posunie až na <strong>~31. mesiac</strong>; pri rovnakej mzde 700 € dokonca na <strong>~36. mesiac</strong>. Skutočná nákladová výhoda NP FSZ je teda podstatne trvácnejšia, než naznačuje porovnanie rôzne odmeňovaných pozícií – preto sú mzdy v module <strong>editovateľné</strong> a nájdete tu aj tlačidlo na ich zrovnanie.</p>
-        <p style="margin-bottom:10px;">Inak povedané: na <strong>krátkodobom horizonte (do 1 roka)</strong> je zamestnanie Jaroslavy na skrátený úväzok jednoznačne výhodnejšie. Pri <strong>strednom a dlhšom horizonte (15+ mesiacov)</strong> je z čisto priamych mzdových nákladov výhodnejší študent – tento rozdiel je však potrebné posudzovať spolu s kvalitatívnymi faktormi zo SWOT analýzy (skúsenosti, stabilita, produktivita, absencia opakovaného zaškoľovania), ktoré pri pozícii vyžadujúcej odbornosť (napr. controlling) výrazne hovoria v prospech skúsenej zamestnankyne.</p>
-        <p>Pre zamestnávateľa, ktorý zvažuje skrátený úväzok, predstavuje kombinácia <strong>"skúsený zamestnanec na 20h v rámci NP FSZ"</strong> najsilnejší argument práve v <strong>prvom roku spolupráce</strong> – ak sa po tomto období osvedčí, prirodzeným ďalším krokom je zváženie prechodu na <strong>plný úväzok</strong> (záložka „Finančné prepočty"), kde príspevok 1 075,98 €/mes. počas 9 mesiacov prináša úsporu 28 % aj v absolútnom vyjadrení podstatne vyššiu.</p>
+        <p style="margin-bottom:10px;">Z čisto <strong>nákladového</strong> pohľadu na 20 h/týždeň platí: počas <strong>prvých 9 mesiacov</strong> (trvanie príspevku podľa Aktualizácie č. 8) je zamestnanie Jaroslavy v rámci NP FSZ jednoznačne lacnejšie – náklad firmy je <strong>približne 1,5× nižší</strong> ako pri študentovi (552 € vs. 816 €/mes. v trhovom scenári), čo predstavuje úsporu ~2 380 € za 9 mesiacov. Po skončení príspevku, počas povinného udržania PM, sa výhoda obracia.<br><br><strong>Kľúčové upozornenie k interpretácii:</strong> v trhovom scenári porovnávame Jaroslavu pri 800 € s brigádnikom pri 700 €, takže <strong>takmer polovicu</strong> mesačného rozdielu po 9. mesiaci (123 € z 274 €, t. j. 45 %) spôsobuje <strong>jednoducho vyššia hrubá mzda</strong>, nie forma zamestnania ani ukončenie dotácie. Kumulatívny priesečník preto v tomto scenári vychádza na <strong>18. mesiac</strong>. Ak obom priradíme <strong>rovnakú hrubú mzdu 800 €</strong>, rozdiel klesne na 151 €/mes. a priesečník sa posunie až na <strong>~33. mesiac</strong>; pri rovnakej mzde 700 € dokonca na <strong>~36. mesiac</strong>. Skutočná nákladová výhoda NP FSZ je teda podstatne trvácnejšia, než naznačuje porovnanie rôzne odmeňovaných pozícií – preto sú mzdy v module <strong>editovateľné</strong> a nájdete tu aj tlačidlo na ich zrovnanie.</p>
+        <p style="margin-bottom:10px;">Inak povedané: na <strong>krátkodobom horizonte (do 1 roka)</strong> je zamestnanie Jaroslavy na skrátený úväzok jednoznačne výhodnejšie. Pri <strong>strednom a dlhšom horizonte (od ~18. mesiaca v trhovom scenári)</strong> je z čisto priamych mzdových nákladov výhodnejší študent – tento rozdiel je však potrebné posudzovať spolu s kvalitatívnymi faktormi zo SWOT analýzy (skúsenosti, stabilita, produktivita, absencia opakovaného zaškoľovania), ktoré pri pozícii vyžadujúcej odbornosť (napr. controlling) výrazne hovoria v prospech skúsenej zamestnankyne.</p>
+        <p>Pre zamestnávateľa, ktorý zvažuje skrátený úväzok, predstavuje kombinácia <strong>"skúsený zamestnanec na 20h v rámci NP FSZ"</strong> najsilnejší argument práve v <strong>prvom roku spolupráce</strong> – ak sa po tomto období osvedčí, prirodzeným ďalším krokom je zváženie prechodu na <strong>plný úväzok</strong> (záložka „Finančné prepočty"), kde príspevok 1 075,98 €/mes. počas 9 mesiacov prináša úsporu <span class="swot-savings">30 %</span> aj v absolútnom vyjadrení podstatne vyššiu.</p>
       </div>
       <div class="disclaimer">
         ⚠️ <strong>Metodická poznámka:</strong> Výpočty pre študenta vychádzajú z platných pravidiel dohody o brigádnickej práci študentov (DoBPŠ) pre rok 2026: <strong>odvodová odpočítateľná položka 200 €/mes.</strong>, z časti odmeny nad ňu zamestnávateľ platí <strong>starobné 14 % + invalidné 3 % + rezervný fond solidarity 4,75 % (spolu 21,75 %)</strong>, z celej odmeny <strong>úrazové 0,8 % + garančné 0,25 % (spolu 1,05 %)</strong>; <strong>zdravotné poistenie sa neplatí</strong> (študent = poistenec štátu). Pri hrubej odmene 700 € to dáva CCP <strong>816,10 €/mes.</strong> Skutočná suma závisí od veku študenta, počtu súbežných dohôd a od toho, či si položku uplatní práve u tohto zamestnávateľa – uplatniť ju možno v jednom mesiaci len na jednu dohodu. <strong>Od 1. 1. 2027 sa položka zvyšuje na 300 €</strong> (v module ju možno prepnúť). Pred rozhodnutím odporúčame konzultáciu s mzdovou účtovníčkou alebo Sociálnou poisťovňou. Modul slúži ako <strong>orientačný nástroj</strong> – rovnaký postup (CCP vs. DoBPŠ náklady) je prenositeľný na akúkoľvek inú pozíciu a mzdovú úroveň.
@@ -1607,7 +1609,7 @@ body{font-family:'Inter',sans-serif;background:#FAF6F0;color:var(--text);min-hei
 <div class="footer-credit">
   Spracovala: <strong style="color:#fff;">Ing. Jaroslava Guspanová</strong> · Košice ·
   <a href="https://www.linkedin.com/in/jaroslava-guspanova/" target="_blank">LinkedIn profil</a>
-  &nbsp;|&nbsp; Dátum: 21. august 2026 &nbsp;|&nbsp;
+  &nbsp;|&nbsp; Dátum: 1. december 2026 &nbsp;|&nbsp;
   Hlavný zdroj: Oznámenie č. 9/2026/§54, Aktualizácia č. 8 (upsvr.gov.sk) · Podrobný zoznam zdrojov v záložke „Zmeny 2026" · Pred použitím odporúčame overiť na ÚPSVaR Košice – nejde o právne záväzný dokument.
 </div>
 
@@ -1629,7 +1631,7 @@ const FSZ_PRESETS = {
   other: { dur: 6, mentor: 2, ret: 4, fszI: true,
            help: 'Ostatní ZUoZ / MUoZ NEET: 6 mes. príspevok · 2 mes. mentoring · 4 mes. udržanie' },
   fsz2:  { dur: 6, mentor: 2, ret: 4, fszI: false,
-           help: 'FSZ II. (iná cieľová skupina – neaktívne osoby v HN): 6 · 2 · 4 mes.; zmluva min. 1 rok' }
+           help: 'FSZ II. (iná cieľová skupina – neaktívne osoby v HN): 6 · 2 · 4 mes.; zmluva min. 1 rok a 20 h týždenne' }
 };
 const SCHEME_RATE = { deminimis: 80, aid50: 50, aid75: 75 };
 
@@ -1772,14 +1774,17 @@ function readFinanceInputs() {
     if (!isNaN(capFull) && capFull === 0) capFull = 0;
   }
 
-  // Podmienky oprávnenosti – len pre FSZ I.
-  if (preset.fszI) {
-    if (contract !== 'indefinite')
-      blockers.push('Pracovný pomer musí byť uzatvorený <strong>na dobu neurčitú</strong> – zadaná je doba určitá (str. 11 oznámenia).');
-    if (!isNaN(agreed) && agreed > 0 && agreed < MIN_HOURS)
-      blockers.push('Rozsah pracovného pomeru musí byť <strong>najmenej 20 hodín týždenne</strong> – zadaných je ' +
-                    fmt2(agreed) + ' h (str. 11 oznámenia).');
-  }
+  // Podmienky oprávnenosti
+  //  FSZ I.  (Oznámenie č. 9/2026, str. 11): doba neurčitá, najmenej 20 h týždenne
+  //  FSZ II. (Oznámenie č. 2/2026, str. 8–9): doba najmenej 1 rok, najmenej 20 h týždenne
+  const src = preset.fszI ? 'str. 11 Oznámenia č. 9/2026' : 'str. 8–9 Oznámenia č. 2/2026 (FSZ II.)';
+  if (preset.fszI && contract !== 'indefinite')
+    blockers.push('Pracovný pomer musí byť uzatvorený <strong>na dobu neurčitú</strong> – zadaná je doba určitá (' + src + ').');
+  if (!preset.fszI && contract === 'fixed_short')
+    blockers.push('Pracovný pomer musí byť uzatvorený <strong>na dobu najmenej jedného roka</strong> – zadaná je doba kratšia (' + src + ').');
+  if (!isNaN(agreed) && agreed > 0 && agreed < MIN_HOURS)
+    blockers.push('Rozsah pracovného pomeru musí byť <strong>najmenej 20 hodín týždenne</strong> – zadaných je ' +
+                  fmt2(agreed) + ' h (' + src + ').');
 
   // Podmienka DNO – posudzuje sa k dnešnému dňu
   let dno = null;
@@ -1831,7 +1836,7 @@ function recalcTPP() {
   setText('pctHelp', f.official ? 'Podľa zvolenej schémy pomoci (' + f.pct + ' % CCP)' : 'Vlastná sadzba');
   setText('contractHelp', f.preset.fszI
     ? 'FSZ I. vyžaduje dobu neurčitú (str. 11 oznámenia)'
-    : 'FSZ II. pripúšťa dobu určitú min. 1 rok – posudzuje sa podľa samostatného oznámenia');
+    : 'FSZ II. vyžaduje dobu najmenej 1 rok – neurčitú alebo určitú (str. 8–9 Oznámenia č. 2/2026)');
 
   // Podmienka DNO
   const dnoEl = document.getElementById('dnoHelp');
@@ -1885,6 +1890,13 @@ function recalcTPP() {
   // ── Tab Finance: top metrics ──
   setText('m-ccp', fmt(r.ccp) + ' €');
   setText('m-ccp-brutto', fmt(r.brutto));
+  setText('prof-brutto', fmt(r.brutto));
+  setText('fin-brutto', fmt(r.brutto));
+  setText('fin-ccp', fmt(r.ccp));
+  setText('fin-80', fmt(r.ccp * 0.8));
+  setText('fin-sub', fmt2(r.contribMonthly));
+  setText('fin-capnote', r.isCapped ? 'limitovaný stropom' : 'pod stropom – počíta sa z ' + fmt(r.pct) + ' % CCP');
+  document.querySelectorAll('.swot-savings').forEach(el => { el.textContent = Math.round(r.savingsPct) + ' %'; });
   setText('m-contribution', fmt2(r.contribMonthly) + ' €');
   setText('m-contribution-total', fmt2(r.contribTotal) + ' €');
   setText('m-contribution-total-months', dur);
@@ -2024,7 +2036,7 @@ function showTab(id) {
 function getCurrentInputs() {
   const f = readFinanceInputs();
   const safe = {
-    brutto: (isNaN(f.brutto) || f.brutto <= 0) ? 1700 : f.brutto,
+    brutto: (isNaN(f.brutto) || f.brutto <= 0) ? 1600 : f.brutto,
     agreedHours: (isNaN(f.agreed) || f.agreed <= 0) ? 40 : f.agreed,
     standardHours: (isNaN(f.standard) || f.standard <= 0) ? 40 : f.standard,
     pct: isNaN(f.pct) ? 80 : f.pct,
@@ -2190,7 +2202,7 @@ function ptStudentParts(b, oop){
 
 function ptModel(){
   const num = id => { const el = document.getElementById(id); return el ? parseFloat(el.value) : NaN; };
-  let bJ  = num('ptJaroBrutto');     if (isNaN(bJ) || bJ < 0) bJ = 850;
+  let bJ  = num('ptJaroBrutto');     if (isNaN(bJ) || bJ < 0) bJ = 800;
   let bS  = num('ptStudBrutto');     if (isNaN(bS) || bS < 0) bS = 700;
   let oop = num('ptOOP');            if (isNaN(oop) || oop < 0) oop = PT_OOP;
   let ah  = num('ptAgreedHours');    if (isNaN(ah) || ah <= 0) ah = 20;

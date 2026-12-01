@@ -18,6 +18,7 @@ Pravidlá výpočtu podľa Oznámenia č. 9/2026/§54, Aktualizácie č. 8:
 - **Mzdový príspevok** = nižšia zo súm *sadzba × CCP* a *1 075,98 € × pomer úväzku*, zaokrúhlená nadol na eurocent (str. 12). Sadzba je 80 % pri de minimis, pri štátnej pomoci 50 % (znevýhodnený zamestnanec) alebo 75 % (zamestnanec so ZP).
 - **Maximum na mentora** = 322,79 € × pomer úväzku, zaokrúhlené nadol (str. 13–14). Suma je odvodená z priemernej mzdy v hospodárstve, **nie z mzdy prijímaného zamestnanca**, a počtom mentorovaných sa nenásobí. Uvádza sa ako orientačné maximum pri celých mesiacoch mentorovania.
 - **Podmienky FSZ I.** — pri zmluve na dobu určitú alebo pri rozsahu pod 20 hodín týždenne aplikácia zobrazí nesplnenú podmienku a odhad príspevku pozastaví (str. 11). Hranica sa posudzuje v hodinách, takže napríklad 18,75 h z 37,5 h ju nespĺňa.
+- **Podmienky FSZ II.** — podľa samostatného Oznámenia č. 2/2026 (str. 8–9) stačí zmluva na dobu najmenej 1 rok, minimum 20 hodín týždenne platí rovnako.
 - **Podmienka DNO** — najmenej 12 po sebe nasledujúcich mesiacov evidencie, vyhodnotená z dátumu začiatku evidencie k dnešnému dňu. Výsledok je *splnenie podmienky DNO*; oprávnenosť posudzuje úrad.
 - **CCP** = hrubá mzda × 136,2 % (odvody zamestnávateľa 36,2 %) — predpoklad modelu.
 
@@ -35,9 +36,11 @@ Kontrolné hodnoty (FSZ I., DNO, de minimis, doba neurčitá, ustanovených 40 h
 
 | Úväzok | Hrubá mzda | Príspevok / mes. | Príspevok za 9 mes. | Mentor max. / mes. | Mentor max. za 3 mes. |
 |---|---:|---:|---:|---:|---:|
-| 20 h · 50 % | 850 € | 537,99 € | 4 841,91 € | 161,39 € | 484,17 € |
-| 30 h · 75 % | 1 275 € | 806,98 € | 7 262,82 € | 242,09 € | 726,27 € |
-| 40 h · 100 % | 1 700 € | 1 075,98 € | 9 683,82 € | 322,79 € | 968,37 € |
+| 20 h · 50 % | 800 € | 537,99 € | 4 841,91 € | 161,39 € | 484,17 € |
+| 30 h · 75 % | 1 200 € | 806,98 € | 7 262,82 € | 242,09 € | 726,27 € |
+| 40 h · 100 % | 1 600 € | 1 075,98 € | 9 683,82 € | 322,79 € | 968,37 € |
+
+Vo všetkých troch prípadoch sa uplatní pomerne krátený strop, takže príspevok je rovnaký pri akejkoľvek vyššej mzde — pri plnom úväzku od 988 €. Nižšia mzda teda príspevok nezmenší, len zvýši podiel nákladov, ktorý pokryje. Predvolená mzda v kalkulačke je 1 600 € a dá sa ľubovoľne zmeniť.
 
 ![Interaktívny kalkulátor s upraviteľnými parametrami a rozpadom CCP](assets/02-kalkulacka.png)
 
@@ -55,7 +58,7 @@ Kontrolné hodnoty (FSZ I., DNO, de minimis, doba neurčitá, ustanovených 40 h
 
 ![Skrátený úväzok — porovnanie so študentom na dohodu, priesečník kumulatívnych nákladov](assets/04-skrateny-uvazok.png)
 
-> **Prečo sú mzdy editovateľné:** ak sa porovnáva skúsená zamestnankyňa pri 850 € s brigádnikom pri 700 €, viac než polovicu rozdielu v nákladoch spôsobuje samotná výška mzdy, nie forma zamestnania ani ukončenie dotácie. Pri rôznych mzdách vychádza kumulatívny priesečník na 15. mesiac, pri rovnakej mzde 850 € až na ~31. mesiac. Modul preto rozdiel rozkladá na obe zložky a ponúka tlačidlo na zrovnanie miezd, ktoré izoluje čistý efekt NP FSZ.
+> **Prečo sú mzdy editovateľné:** ak sa porovnáva skúsená zamestnankyňa pri 800 € s brigádnikom pri 700 €, takmer polovicu rozdielu v nákladoch po skončení príspevku (45 %) spôsobuje samotná výška mzdy, nie forma zamestnania ani ukončenie dotácie. Pri rôznych mzdách vychádza kumulatívny priesečník na 18. mesiac, pri rovnakej mzde 800 € až na ~33. mesiac. Modul preto rozdiel rozkladá na obe zložky a ponúka tlačidlo na zrovnanie miezd, ktoré izoluje čistý efekt NP FSZ.
 
 ### Ďalšie pohľady
 
