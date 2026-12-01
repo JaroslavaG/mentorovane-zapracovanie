@@ -457,7 +457,7 @@ body{font-family:'Inter',sans-serif;background:#FAF6F0;color:var(--text);min-hei
           <div class="tl-item">
             <div class="tl-dot red"></div>
             <div class="tl-period">10/2023 – <span id="evid-end">august 2026</span> <strong>(<span id="evid-months">34</span> mesiacov)</strong></div>
-            <div class="tl-content"><strong>Evidovaná na ÚPSVaR Košice</strong> – dlhodobá nezamestnanosť (definícia: evidencia &gt; 12 mesiacov). Súbežne: 13 certifikovaných kurzov (Power BI, SQL, SAP, AI agenti, finančná analýza…)</div>
+            <div class="tl-content"><strong>Evidovaná na ÚPSVaR Košice</strong> – dlhodobá nezamestnanosť (definícia: evidencia <strong>najmenej 12 po sebe nasledujúcich mesiacov</strong>). Súbežne: 13 certifikovaných kurzov (Power BI, SQL, SAP, AI agenti, finančná analýza…)</div>
           </div>
           <div class="tl-item">
             <div class="tl-dot teal"></div>
@@ -472,7 +472,7 @@ body{font-family:'Inter',sans-serif;background:#FAF6F0;color:var(--text);min-hei
         <div style="display:flex;flex-direction:column;gap:10px;">
           <div class="elig-block yes">
             <div class="elig-title">✅ Dlhodobo nezamestnaná (DNO) – PRIMÁRNA KATEGÓRIA</div>
-            <div class="elig-text">Evidovaná &gt; 12 po sebe nasledujúcich mesiacov = splnené s výraznou rezervou (nepretržite od 10/2023, žiadna horná hranica). DNO patrí do <strong>prioritného balíka</strong> spolu s ISCED 0–2, OZP a 50+ a ZUoZ bez PPPZ. Podľa Oznámenia č. 9/2026/§54, Aktualizácie č. 8 (účinnosť od 14. 7. 2026): <strong>mzdový príspevok max. 80 % CCP, strop 1 075,98 €/mes., po 9 mesiacov</strong> + <strong>mentoring 3 mesiace</strong> (strop 322,79 €/mes.) + <strong>povinné udržanie PM 6 mesiacov</strong> bez príspevku.</div>
+            <div class="elig-text">Evidencia <strong>najmenej 12 po sebe nasledujúcich mesiacov</strong> = <strong>podmienka DNO splnená</strong> s výraznou rezervou (nepretržite od 10/2023, žiadna horná hranica; posúdené k <span id="elig-asof">dnešnému dňu</span>). Oprávnenosť a poskytnutie príspevku posudzuje úrad podľa ďalších podmienok a dokladov. DNO patrí do <strong>prioritného balíka</strong> spolu s ISCED 0–2, OZP a 50+ a ZUoZ bez PPPZ. Podľa Oznámenia č. 9/2026/§54, Aktualizácie č. 8 (účinnosť od 14. 7. 2026): <strong>mzdový príspevok max. 80 % CCP, strop 1 075,98 €/mes., po 9 mesiacov</strong> + <strong>mentoring 3 mesiace</strong> (strop 322,79 €/mes.) + <strong>povinné udržanie PM 6 mesiacov</strong> bez príspevku.</div>
           </div>
           <div class="elig-block yes">
             <div class="elig-title">✅ Overené z primárneho zdroja</div>
@@ -566,13 +566,13 @@ body{font-family:'Inter',sans-serif;background:#FAF6F0;color:var(--text);min-hei
       <div style="font-size:11px;color:var(--text-mid);line-height:1.7;">
         Pre <strong>prioritný balík</strong> cieľových skupín – <strong>DNO</strong> (evidencia ≥ 12 po sebe nasledujúcich mesiacov, žiadna horná hranica), ISCED 0–2, OZP a 50+, ZUoZ bez PPPZ – sú v oficiálnom Oznámení stanovené tieto parametre:
         <br><br>
-        • <strong>Mzdový príspevok:</strong> max. 80 % CCP (v rámci schémy minimálnej pomoci alebo mimo schém), najviac však <strong>1 075,98 €/mes.</strong> – tento absolútny strop zodpovedá 50 % CCP vypočítanej z priemernej mzdy v hospodárstve SR (I.–III. Q 2025), platný pre rok 2026
+        • <strong>Mzdový príspevok:</strong> nižšia zo súm <strong>80 % CCP</strong> (schéma minimálnej pomoci alebo mimo schém) a <strong>1 075,98 €/mes. × pomer úväzku</strong>, zaokrúhlená nadol na eurocent (str. 12). Strop <strong>1 075,98 €/mes.</strong> – tento absolútny strop zodpovedá 50 % CCP vypočítanej z priemernej mzdy v hospodárstve SR (I.–III. Q 2025), platný pre rok 2026
         <br>
         • <strong>Doba poskytovania príspevku na mzdu: 9 mesiacov</strong>
         <br>
         • <strong>Povinné udržanie pracovného miesta po skončení príspevku: 6 mesiacov</strong> → celkový horizont = <strong>15 mesiacov</strong>
         <br>
-        • <strong>Príspevok na mentora: 3 mesiace</strong>, strop <strong>322,79 €/mes.</strong> (15 % CCP z priemernej mzdy, rok 2026); ak pracovný pomer nezačne 1. dňom mesiaca, ide o 1 neúplný + 2 plné mesiace. Jeden mentor môže súčasne viesť 1–4 zamestnancov
+        • <strong>Maximum na mentora: 3 mesiace × 322,79 €/mes.</strong> pri plnom úväzku – suma je odvodená z <strong>priemernej mzdy v hospodárstve SR</strong>, nie z mzdy prijímaného zamestnanca (str. 13); pri kratšom pracovnom čase sa pomerne kráti. Ak pracovný pomer nezačne 1. dňom mesiaca, ide o 1 neúplný + 2 plné mesiace. Jeden mentor môže súčasne viesť 1–4 zamestnancov a strop sa ich počtom nenásobí
         <br>
         • Pri skrátenom úväzku sa príspevok aj strop kráti alikvotne
         <br>
@@ -587,67 +587,136 @@ body{font-family:'Inter',sans-serif;background:#FAF6F0;color:var(--text);min-hei
       <div style="font-weight:700;font-size:13px;color:var(--steel);margin-bottom:4px;">💶 Interaktívny prepočet pre plný úväzok (TPP)</div>
       <div style="font-size:11px;color:var(--text-muted);line-height:1.5;margin-bottom:4px;">Predvolené hodnoty zodpovedajú <strong>Aktualizácii č. 8</strong> (účinnosť 14. 7. 2026) pre prioritný balík vrátane DNO. Všetky polia sú upraviteľné – zmeny sa prejavia okamžite aj na záložke „Porovnanie skupín projektu".</div>
 
+      <!-- Režim výpočtu -->
+      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px;">
+        <label style="display:flex;align-items:center;gap:6px;font-size:11.5px;font-weight:600;color:var(--navy);cursor:pointer;">
+          <input type="radio" name="calcMode" id="modeOfficial" value="official" checked> Podľa oznámenia (Akt. č. 8)
+        </label>
+        <label style="display:flex;align-items:center;gap:6px;font-size:11.5px;font-weight:600;color:var(--text-muted);cursor:pointer;">
+          <input type="radio" name="calcMode" id="modeFree" value="free"> Voľná simulácia (vlastné parametre)
+        </label>
+      </div>
+
       <div class="calc-grid">
         <div class="calc-field">
-          <label for="bruttoInput">Hrubá mzda</label>
+          <label for="progInput">Program / cieľová skupina</label>
           <div class="calc-input-row">
-            <input type="number" id="bruttoInput" value="1700" min="700" max="15000" step="10">
-            <span class="calc-unit">€/mes.</span>
+            <select id="progInput" style="flex:1;min-width:0;width:100%;padding:8px 10px;border:1px solid var(--rule);border-radius:6px;font-size:12.5px;font-weight:700;color:var(--navy);font-family:'Sora',sans-serif;background:var(--white);">
+              <option value="dno" selected>FSZ I. – DNO, ISCED 0–2, OZP a 50+, ZUoZ bez PPPZ</option>
+              <option value="other">FSZ I. – ostatní ZUoZ a ostatní MUoZ NEET</option>
+              <option value="fsz2">FSZ II. – neaktívne osoby v hmotnej núdzi</option>
+            </select>
           </div>
-          <div class="calc-help">Hrubá mesačná mzda zamestnanca pred odvodmi</div>
+          <div class="calc-help" id="progHelp">Prioritný balík: 9 mes. príspevok · 3 mes. mentoring · 6 mes. udržanie</div>
         </div>
         <div class="calc-field">
-          <label for="pctInput">% z CCP</label>
+          <label for="schemeInput">Schéma pomoci</label>
+          <div class="calc-input-row">
+            <select id="schemeInput" style="flex:1;min-width:0;width:100%;padding:8px 10px;border:1px solid var(--rule);border-radius:6px;font-size:12.5px;font-weight:700;color:var(--navy);font-family:'Sora',sans-serif;background:var(--white);">
+              <option value="deminimis" selected>De minimis / mimo schém – 80 % CCP</option>
+              <option value="aid50">Štátna pomoc – znevýhodnený zamestnanec, 50 % CCP</option>
+              <option value="aid75">Štátna pomoc – zamestnanec so ZP, 75 % CCP</option>
+            </select>
+          </div>
+          <div class="calc-help">Výber sadzby je modelový scenár – splnenie podmienok schémy posudzuje úrad</div>
+        </div>
+        <div class="calc-field">
+          <label for="contractInput">Typ pracovnej zmluvy</label>
+          <div class="calc-input-row">
+            <select id="contractInput" style="flex:1;min-width:0;width:100%;padding:8px 10px;border:1px solid var(--rule);border-radius:6px;font-size:12.5px;font-weight:700;color:var(--navy);font-family:'Sora',sans-serif;background:var(--white);">
+              <option value="indefinite" selected>Doba neurčitá</option>
+              <option value="fixed">Doba určitá</option>
+            </select>
+          </div>
+          <div class="calc-help" id="contractHelp">FSZ I. vyžaduje dobu neurčitú (str. 11 oznámenia)</div>
+        </div>
+
+        <div class="calc-field">
+          <label for="agreedHoursInput">Dohodnutý týždenný čas</label>
+          <div class="calc-input-row">
+            <input type="number" id="agreedHoursInput" value="40" min="0" max="80" step="0.25">
+            <span class="calc-unit">h/týž.</span>
+          </div>
+          <div class="calc-help">Rozsah dohodnutý v pracovnej zmluve</div>
+        </div>
+        <div class="calc-field">
+          <label for="standardHoursInput">Ustanovený týždenný čas</label>
+          <div class="calc-input-row">
+            <input type="number" id="standardHoursInput" value="40" min="0.25" max="80" step="0.25">
+            <span class="calc-unit">h/týž.</span>
+          </div>
+          <div class="calc-help">Plný úväzok u zamestnávateľa · pomer úväzku = <strong id="ratioOut">100,0 %</strong></div>
+        </div>
+        <div class="calc-field">
+          <label for="bruttoInput">Mesačná hrubá mzda pri zadanom úväzku</label>
+          <div class="calc-input-row">
+            <input type="number" id="bruttoInput" value="1700" min="0" max="15000" step="10">
+            <span class="calc-unit">€/mes.</span>
+          </div>
+          <div class="calc-help">Suma skutočne dohodnutá za tento úväzok – ďalej sa už nekráti</div>
+        </div>
+
+        <div class="calc-field">
+          <label for="pctInput">Sadzba pomoci (% z CCP)</label>
           <div class="calc-input-row">
             <input type="number" id="pctInput" value="80" min="0" max="100" step="1">
             <span class="calc-unit">%</span>
           </div>
-          <div class="calc-help">Teoretická sadzba príspevku (80 % = schéma de minimis)</div>
+          <div class="calc-help" id="pctHelp">Podľa zvolenej schémy pomoci</div>
         </div>
         <div class="calc-field">
-          <label for="capInput">Strop</label>
+          <label for="capInput">Mzdový strop pri tomto úväzku</label>
           <div class="calc-input-row">
-            <input type="number" id="capInput" value="1075.98" min="0" max="5000" step="0.01" placeholder="0 = bez stropu">
+            <input type="number" id="capInput" value="1075.98" min="0" max="5000" step="0.01">
             <span class="calc-unit">€/mes.</span>
           </div>
-          <div class="calc-help">Max. mesačná suma podľa Aktualizácie č. 8 (0 = bez stropu)</div>
+          <div class="calc-help" id="capHelp">1 075,98 € × pomer úväzku, zaokrúhlené nadol na eurocent</div>
         </div>
         <div class="calc-field">
-          <label for="durInput">Príspevok</label>
+          <label for="dnoStartInput">Začiatok nepretržitej evidencie UoZ</label>
           <div class="calc-input-row">
-            <input type="number" id="durInput" value="9" min="1" max="18" step="1">
+            <input type="date" id="dnoStartInput" value="2023-10-01" style="flex:1;min-width:0;width:100%;padding:8px 10px;border:1px solid var(--rule);border-radius:6px;font-size:12.5px;font-weight:700;color:var(--navy);font-family:'Sora',sans-serif;background:var(--white);">
+          </div>
+          <div class="calc-help" id="dnoHelp">Podmienka DNO: najmenej 12 po sebe nasledujúcich mesiacov</div>
+        </div>
+
+        <div class="calc-field">
+          <label for="durInput">Príspevok na mzdu</label>
+          <div class="calc-input-row">
+            <input type="number" id="durInput" value="9" min="0" max="24" step="1">
             <span class="calc-unit">mes.</span>
           </div>
-          <div class="calc-help">Dĺžka poskytovania príspevku na mzdu</div>
+          <div class="calc-help">Doba poskytovania podľa cieľovej skupiny</div>
         </div>
         <div class="calc-field">
-          <label for="retInput">Udržanie</label>
-          <div class="calc-input-row">
-            <input type="number" id="retInput" value="6" min="0" max="12" step="1">
-            <span class="calc-unit">mes.</span>
-          </div>
-          <div class="calc-help">Povinné udržanie PM po príspevku (bez podpory)</div>
-        </div>
-        <div class="calc-field">
-          <label for="mentorInput">Mentor</label>
+          <label for="mentorInput">Mentoring</label>
           <div class="calc-input-row">
             <input type="number" id="mentorInput" value="3" min="0" max="12" step="1">
             <span class="calc-unit">mes.</span>
           </div>
-          <div class="calc-help">Počet mesiacov mentoringu (prioritný balík = 3, ostatní = 2)</div>
+          <div class="calc-help">Celé mesiace mentorovania</div>
+        </div>
+        <div class="calc-field">
+          <label for="retInput">Udržanie PM</label>
+          <div class="calc-input-row">
+            <input type="number" id="retInput" value="6" min="0" max="24" step="1">
+            <span class="calc-unit">mes.</span>
+          </div>
+          <div class="calc-help">Povinné udržanie po príspevku (bez podpory)</div>
         </div>
       </div>
 
-      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:14px;">
-        <button onclick="document.getElementById('bruttoInput').value=1700; document.getElementById('pctInput').value=80; document.getElementById('capInput').value=1075.98; document.getElementById('durInput').value=9; document.getElementById('retInput').value=6; document.getElementById('mentorInput').value=3; recalcTPP();"
-          style="font-size:10.5px;font-weight:600;color:var(--teal);background:var(--teal-light);border:1px solid #C9DDF2;border-radius:6px;padding:8px 12px;cursor:pointer;">✅ FSZ I. · Akt. č. 8 – prioritný balík (DNO): 80 % / strop 1 075,98 € / 9+6 mes. / mentor 3 mes.</button>
-        <button onclick="document.getElementById('bruttoInput').value=1700; document.getElementById('pctInput').value=80; document.getElementById('capInput').value=1075.98; document.getElementById('durInput').value=6; document.getElementById('retInput').value=4; document.getElementById('mentorInput').value=2; recalcTPP();"
-          style="font-size:10.5px;font-weight:600;color:#8A6500;background:var(--gold-pale);border:1px solid #E8C96A;border-radius:6px;padding:8px 12px;cursor:pointer;">🟡 FSZ I. · Akt. č. 8 – ostatní ZUoZ / MUoZ NEET: 80 % / strop 1 075,98 € / 6+4 mes. / mentor 2 mes.</button>
-        <button onclick="document.getElementById('bruttoInput').value=1700; document.getElementById('pctInput').value=80; document.getElementById('capInput').value=1075.98; document.getElementById('durInput').value=6; document.getElementById('retInput').value=4; document.getElementById('mentorInput').value=2; recalcTPP();"
-          style="font-size:10.5px;font-weight:600;color:#A85A70;background:var(--rose-light);border:1px solid #F0C4D1;border-radius:6px;padding:8px 12px;cursor:pointer;">🌸 FSZ II. (neaktívne osoby v HN) – iná cieľová skupina: 80 % / strop 1 075,98 € / 6+4 mes. / mentor 2 mes.</button>
-        <button onclick="document.getElementById('bruttoInput').value=1700; document.getElementById('pctInput').value=50; document.getElementById('capInput').value=1075.98; document.getElementById('durInput').value=9; document.getElementById('retInput').value=6; document.getElementById('mentorInput').value=3; recalcTPP();"
-          style="font-size:10.5px;font-weight:500;color:var(--blue-accent);background:var(--white);border:1px solid var(--rule);border-radius:6px;padding:8px 12px;cursor:pointer;">🏛️ Schéma štátnej pomoci (nad strop de minimis): 50 % CCP / 9+6 mes.</button>
+      <div id="freeModeNote" style="display:none;margin-top:12px;font-size:11px;font-weight:600;color:#8A6500;background:var(--gold-pale);border:1px solid #E8C96A;border-radius:6px;padding:8px 12px;">
+        🧪 <strong>Voľná simulácia</strong> – sadzba, strop a doby sú vaše vlastné parametre a nemusia zodpovedať Oznámeniu č. 9/2026, Aktualizácii č. 8. Pre odhad podľa oznámenia prepnite späť na prvý režim.
       </div>
+
+      <div id="blockBox" style="display:none;margin-top:12px;font-size:11.5px;font-weight:600;color:var(--red);background:var(--red-light);border:1px solid #F0C4C4;border-radius:6px;padding:10px 12px;line-height:1.7;">
+        <div style="margin-bottom:4px;">⛔ <strong>Odhad príspevku je pozastavený – nesplnená podmienka podľa oznámenia:</strong></div>
+        <div id="blockList"></div>
+      </div>
+
+      <div id="inputWarn" style="display:none;margin-top:12px;font-size:11.5px;font-weight:600;color:#8A6500;background:var(--gold-pale);border:1px solid #E8C96A;border-radius:6px;padding:10px 12px;line-height:1.7;"></div>
+
       <div id="capWarning" style="display:none;margin-top:10px;font-size:11px;font-weight:600;color:var(--red);background:var(--red-light);border-radius:6px;padding:8px 12px;">
         ⚠️ Pri zadanej mzde by príspevok podľa % presiahol zadaný strop – v prepočte sa preto použil <strong>strop</strong>, nie percento.
       </div>
@@ -660,16 +729,16 @@ body{font-family:'Inter',sans-serif;background:#FAF6F0;color:var(--text);min-hei
         <div class="metric-label">Celková cena práce (CCP)<br>za mesiac (brutto <span id="m-ccp-brutto">1 700</span> €)</div>
       </div>
       <div class="metric teal">
-        <div class="metric-val" id="m-contribution">1 076 €</div>
-        <div class="metric-label">Mesačný príspevok ÚPSVaR<br>(<span id="m-contribution-pct">46,47 (efekt., limit. stropom)</span> % z CCP<span id="m-contribution-capnote">, strop 1 075,98 €/mes.</span>)</div>
+        <div class="metric-val" id="m-contribution">1 075,98 €</div>
+        <div class="metric-label">Mesačný mzdový príspevok<br>(sadzba <span id="m-rate">80</span> % CCP · úväzok <span id="m-ratio">100,0</span> %<span id="m-contribution-capnote">, strop 1 075,98 €/mes.</span>)</div>
       </div>
       <div class="metric gold">
         <div class="metric-val" id="m-contribution-total">9 684 €</div>
         <div class="metric-label">Príspevok na mzdu celkom<br>(<span id="m-contribution-total-months">9</span> mes. × <span id="m-contribution-total-pct">46,47 (efekt.)</span> % CCP)</div>
       </div>
       <div class="metric rose">
-        <div class="metric-val" id="m-mentor-total">~968 €</div>
-        <div class="metric-label">Príspevok na mentora<br>(<span id="m-mentor-months">3</span> mes. × min(15 % CCP, 322,79 €))</div>
+        <div class="metric-val" id="m-mentor-total">968,37 €</div>
+        <div class="metric-label">Maximum na mentora – orientačné pri celých mesiacoch<br>(<span id="m-mentor-months">3</span> mes. × <span id="m-mentor-monthly">322,79</span> €)</div>
       </div>
     </div>
 
@@ -692,7 +761,7 @@ body{font-family:'Inter',sans-serif;background:#FAF6F0;color:var(--text);min-hei
           <div class="calc-label"><strong>Celková cena práce (CCP)</strong></div>
           <div class="calc-value positive"><strong id="calc-ccp-total">2 315,40 € ≈ 2 315 €</strong></div>
         </div>
-        <div class="disclaimer" style="margin-top:12px;">Sadzba odvodov platná pre rok 2026. Presná výška závisí od individuálnych podmienok. Príspevok sa kráti úmerne k dohodnutému pracovnému času (pri plnom úväzku sa krátiť nebude).</div>
+        <div class="disclaimer" style="margin-top:12px;"><strong>Predpoklad modelu:</strong> odvody zamestnávateľa 36,2 % (sociálne 25,2 % + zdravotné 11 %), sadzba platná pre rok 2026. Skutočná výška závisí od individuálnych podmienok. CCP sa počíta zo zadanej mesačnej hrubej mzdy pri zadanom úväzku – mzda sa pomerom úväzku už ďalej nekráti. Pomerne sa kráti <strong>mzdový strop a maximum na mentora</strong>.</div>
       </div>
 
       <div class="card">
@@ -725,6 +794,29 @@ body{font-family:'Inter',sans-serif;background:#FAF6F0;color:var(--text);min-hei
           <div class="calc-label"><strong>🎯 Úspora zamestnávateľa</strong></div>
           <div class="calc-value positive"><strong id="calc-savings">9 684 € (28 %)</strong></div>
         </div>
+      </div>
+    </div>
+
+    <div class="card" style="margin-bottom:16px;border-left:4px solid var(--rose);">
+      <div class="card-title">👥 Príspevok na mentora – samostatne od mzdového príspevku</div>
+      <div class="calc-row">
+        <div class="calc-label">Maximum na mentora za celý mesiac (322,79 € × pomer úväzku)</div>
+        <div class="calc-value" id="mentor-monthly-row">322,79 €</div>
+      </div>
+      <div class="calc-row">
+        <div class="calc-label">Počet mesiacov mentorovania</div>
+        <div class="calc-value" id="mentor-months-row">3 mes.</div>
+      </div>
+      <div class="calc-row" style="border-top:2px solid var(--rose);margin-top:4px;padding-top:12px;">
+        <div class="calc-label"><strong>Orientačné maximum pri celých mesiacoch mentorovania</strong></div>
+        <div class="calc-value positive"><strong id="mentor-total-row">968,37 €</strong></div>
+      </div>
+      <div class="disclaimer" style="margin-top:12px;">
+        Maximum vychádza z <strong>322,79 € mesačne</strong> – sumy odvodenej z priemernej mzdy v hospodárstve SR, nie z mzdy prijímaného zamestnanca (str. 13 oznámenia). Pri kratšom pracovnom čase mentorovaného zamestnanca sa pomerne kráti (str. 14).
+        <br><br>
+        Ide o <strong>orientačné maximum pri celých mesiacoch</strong>. Ak mentorovanie začne v priebehu mesiaca alebo sa celé dni nevykonáva, skutočná úhrada sa kráti podľa mesačnej evidencie mentorovania.
+        <br><br>
+        <strong>Zamestnávateľ určuje mentora vždy</strong>, aj keď sa naň príspevok neposkytuje. Pracovný úväzok mentora musí byť minimálne v rozsahu úväzku mentorovaného zamestnanca. Ak sa príspevok poskytuje, mzda za mentorovanie na výplatnej páske musí dosiahnuť aspoň jeho výšku. Jeden mentor môže súčasne viesť <strong>1 až 4</strong> mentorovaných zamestnancov a jeho mesačný strop sa ich počtom <strong>nenásobí</strong>.
       </div>
     </div>
 
@@ -844,12 +936,28 @@ body{font-family:'Inter',sans-serif;background:#FAF6F0;color:var(--text);min-hei
 
       <div class="calc-grid">
         <div class="calc-field">
-          <label>Jaroslava – hrubá mzda (0,5 FTE)</label>
+          <label>Jaroslava – hrubá mzda pri zadanom úväzku</label>
           <div class="calc-input-row">
             <input type="number" id="ptJaroBrutto" value="850" min="0" step="10">
             <span class="calc-label">€/mes.</span>
           </div>
-          <div class="calc-help">Pracovný pomer · odvody zamestnávateľa 36,2 %</div>
+          <div class="calc-help">Pracovný pomer · odvody zamestnávateľa 36,2 % (predpoklad modelu)</div>
+        </div>
+        <div class="calc-field">
+          <label>Dohodnutý týždenný čas</label>
+          <div class="calc-input-row">
+            <input type="number" id="ptAgreedHours" value="20" min="0" max="80" step="0.25">
+            <span class="calc-label">h/týž.</span>
+          </div>
+          <div class="calc-help">FSZ I. vyžaduje najmenej 20 h týždenne</div>
+        </div>
+        <div class="calc-field">
+          <label>Ustanovený týždenný čas</label>
+          <div class="calc-input-row">
+            <input type="number" id="ptStandardHours" value="40" min="0.25" max="80" step="0.25">
+            <span class="calc-label">h/týž.</span>
+          </div>
+          <div class="calc-help">Pomer úväzku = <strong id="pt-ratio-out">50,0 %</strong></div>
         </div>
         <div class="calc-field">
           <label>Študent – hrubá mzda (DoBPŠ)</label>
@@ -882,10 +990,11 @@ body{font-family:'Inter',sans-serif;background:#FAF6F0;color:var(--text);min-hei
           <div class="profile-role">Asistentka controllingu · 20 h/týždeň · DNO</div>
           <div class="profile-row"><span>Hrubá mzda</span><span id="pt-j-brutto">850,00 €/mes.</span></div>
           <div class="profile-row"><span>Celková cena práce (CCP)</span><span id="pt-j-ccp">1 157,70 €/mes.</span></div>
-          <div class="profile-row"><span>Príspevok ÚPSVaR (mes. 1–9, strop 0,5 FTE)</span><span id="pt-j-sub">537,99 €/mes.</span></div>
+          <div class="profile-row"><span>Mzdový strop pri tomto úväzku</span><span id="pt-j-cap">537,99 €/mes.</span></div>
+          <div class="profile-row"><span>Mzdový príspevok ÚPSVaR (mes. 1–9)</span><span id="pt-j-sub">537,99 €/mes.</span></div>
           <div class="profile-row"><span>Náklad firmy (mes. 1–9)</span><span id="pt-j-m1">619,71 €/mes.</span></div>
           <div class="profile-row"><span>Náklad firmy (mes. 10–15, udržanie)</span><span id="pt-j-m2">1 157,70 €/mes.</span></div>
-          <div class="profile-row"><span>Príspevok na mentora (3 mes., strop pri 0,5 FTE)</span><span id="pt-j-mentor">161,39 €/mes.</span></div>
+          <div class="profile-row"><span>Maximum na mentora (3 mes., 322,79 € × úväzok)</span><span id="pt-j-mentor">161,39 €/mes.</span></div>
           <div class="profile-row"><span>Záväzok zamestnávateľa</span><span>doba neurčitá + 6 mes. udržanie</span></div>
         </div>
         <div class="profile-card student">
@@ -1506,70 +1615,95 @@ body{font-family:'Inter',sans-serif;background:#FAF6F0;color:var(--text);min-hei
 // ════════════════════════════════════════════════════════
 // TPP (full-time) CALCULATION ENGINE — dynamic by brutto wage
 // ════════════════════════════════════════════════════════
-const SOCIAL_RATE = 0.252;   // employer social insurance = 25.2%
-const HEALTH_RATE = 0.11;    // employer health insurance = 11% (since 2024)
-const LEVY_RATE   = 1 + SOCIAL_RATE + HEALTH_RATE; // 1.362 (36.2%)
-const MENTOR_CAP  = 322.79;  // max mentor contribution €/mes. (15% CCP from avg. wage, 2026)
+const SOCIAL_RATE = 0.252;   // odvody zamestnávateľa – sociálne 25,2 %
+const HEALTH_RATE = 0.11;    // odvody zamestnávateľa – zdravotné 11 %
+const LEVY_RATE   = 1 + SOCIAL_RATE + HEALTH_RATE; // 1,362 (36,2 %) – predpoklad modelu
+const MENTOR_CAP  = 322.79;  // max. na mentora €/mes. pri plnom úväzku (Akt. č. 8, str. 13)
+const WAGE_CAP    = 1075.98; // max. mzdový príspevok €/mes. pri plnom úväzku (str. 12)
+const MIN_HOURS   = 20;      // min. rozsah pracovného pomeru pre FSZ I. (str. 11)
 
-function fmt(num) {
-  // Slovak format, no decimals, space thousands separator
-  return Math.round(num).toLocaleString('sk-SK');
-}
+// Doby podľa cieľovej skupiny (Akt. č. 8, str. 12 a 14)
+const FSZ_PRESETS = {
+  dno:   { dur: 9, mentor: 3, ret: 6, fszI: true,
+           help: 'Prioritný balík: 9 mes. príspevok · 3 mes. mentoring · 6 mes. udržanie' },
+  other: { dur: 6, mentor: 2, ret: 4, fszI: true,
+           help: 'Ostatní ZUoZ / MUoZ NEET: 6 mes. príspevok · 2 mes. mentoring · 4 mes. udržanie' },
+  fsz2:  { dur: 6, mentor: 2, ret: 4, fszI: false,
+           help: 'FSZ II. (iná cieľová skupina – neaktívne osoby v HN): 6 · 2 · 4 mes.; zmluva min. 1 rok' }
+};
+const SCHEME_RATE = { deminimis: 80, aid50: 50, aid75: 75 };
+
+function fmt(num) { return Math.round(num).toLocaleString('sk-SK'); }
 function fmt2(num) {
-  // Slovak format, 2 decimals
   return num.toLocaleString('sk-SK', {minimumFractionDigits:2, maximumFractionDigits:2});
 }
+// Zaokrúhlenie nadol na eurocent (str. 12 a 13 oznámenia). Epsilon kryje binárnu
+// nepresnosť – bez neho by 1 075,98 × 0,5 vyšlo 537,98 namiesto 537,99.
+function floorCent(x) { return Math.floor(x * 100 + 1e-6) / 100; }
 
-function computeTPP(brutto, pct, cap, dur, ret, mentorMonths) {
-  if (pct == null || isNaN(pct)) pct = 80;
-  if (cap == null || isNaN(cap) || cap < 0) cap = 0;
-  if (dur == null || isNaN(dur) || dur < 1) dur = 9;
-  if (dur > 24) dur = 24;
-  if (ret == null || isNaN(ret) || ret < 0) ret = 6;
-  if (mentorMonths == null || isNaN(mentorMonths) || mentorMonths < 0) mentorMonths = 3;
+// Celé mesiace medzi dvoma dátumami (deň pred dovŕšením sa ešte nepočíta).
+function fullMonthsBetween(start, end) {
+  if (!(start instanceof Date) || isNaN(start) || !(end instanceof Date) || isNaN(end)) return null;
+  let m = (end.getFullYear() - start.getFullYear()) * 12 + (end.getMonth() - start.getMonth());
+  if (end.getDate() < start.getDate()) m -= 1;
+  return m;
+}
+
+// ── JEDINÉ VÝPOČTOVÉ JADRO – používa ho hlavný kalkulátor aj modul Skrátený úväzok ──
+function fszCore(o) {
+  const brutto        = o.brutto;
+  const agreedHours   = o.agreedHours;
+  const standardHours = o.standardHours;
+  const ratio         = standardHours > 0 ? agreedHours / standardHours : 0;
 
   const social = brutto * SOCIAL_RATE;
   const health = brutto * HEALTH_RATE;
-  const ccp = brutto * LEVY_RATE;
+  const ccp    = brutto * LEVY_RATE;   // z mzdy pri zadanom úväzku, ďalej sa nekráti
 
-  const contribRaw = ccp * (pct / 100);
-  const isCapped = cap > 0 && contribRaw > cap;
-  const contribMonthly = isCapped ? cap : contribRaw;
-  const effectivePct = ccp > 0 ? (contribMonthly / ccp) * 100 : 0;
+  const pct     = o.pct;
+  const capFull = (o.capFull == null) ? WAGE_CAP : o.capFull;
+  const cap     = capFull > 0 ? floorCent(capFull * ratio) : 0;
 
-  const horizon = dur + ret; // total evaluation period (subsidy + mandatory retention)
+  const raw      = ccp * (pct / 100);
+  const isCapped = cap > 0 && raw > cap;
+  const contribMonthly = floorCent(isCapped ? cap : raw);
+  const effectivePct   = ccp > 0 ? (contribMonthly / ccp) * 100 : 0;
+
+  const mentorMonthly = floorCent(MENTOR_CAP * ratio);
+  const mentorMonths  = o.mentorMonths;
+  const mentorTotal   = floorCent(mentorMonthly * mentorMonths);
+
+  const dur = o.dur, ret = o.ret, horizon = dur + ret;
   const empCostSubsidyMonthly = ccp - contribMonthly;
-  const empCostSubsidyTotal = empCostSubsidyMonthly * dur;
-  const contribTotal = contribMonthly * dur;
+  const empCostSubsidyTotal   = empCostSubsidyMonthly * dur;
+  const contribTotal          = floorCent(contribMonthly * dur);
   const empCostRetentionTotal = ccp * ret;
-  const totalHorizon = empCostSubsidyTotal + empCostRetentionTotal;
+  const totalHorizon          = empCostSubsidyTotal + empCostRetentionTotal;
   const withoutSubsidyHorizon = ccp * horizon;
-  const savings = withoutSubsidyHorizon - totalHorizon;
-  const savingsPct = horizon > 0 ? (savings / withoutSubsidyHorizon) * 100 : 0;
+  const savings               = withoutSubsidyHorizon - totalHorizon;
+  const savingsPct            = withoutSubsidyHorizon > 0 ? (savings / withoutSubsidyHorizon) * 100 : 0;
 
-  // Mentor contribution: 15% of CCP, capped at MENTOR_CAP (322.79 €/mes. for 2026)
-  const mentorMonthlyRaw = ccp * 0.15;
-  const mentorMonthly = MENTOR_CAP > 0 ? Math.min(mentorMonthlyRaw, MENTOR_CAP) : mentorMonthlyRaw;
-  const mentorTotal = mentorMonthly * mentorMonths;
+  // Referencia „ostatní ZUoZ / NEET" (6 mes.) na rovnakom horizonte
+  const refShort      = Math.min(6, horizon);
+  const contrib3mo    = floorCent(contribMonthly * refShort);
+  const totalZUoZ18   = empCostSubsidyMonthly * refShort + ccp * (horizon - refShort);
+  const savingsZUoZ   = withoutSubsidyHorizon - totalZUoZ18;
+  const savingsZUoZPct= withoutSubsidyHorizon > 0 ? (savingsZUoZ / withoutSubsidyHorizon) * 100 : 0;
 
-  // "Ostatní ZUoZ / mladí NEET" reference: 6 mes. subsidy (per Oznámenie), remainder of
-  // the same horizon at full CCP — for a like-for-like comparison over `horizon` months
-  const refShort = Math.min(6, horizon);
-  const contrib3mo = contribMonthly * refShort;
-  const empCost1_3_total = empCostSubsidyMonthly * refShort;
-  const empCost4_18_total = ccp * (horizon - refShort);
-  const totalZUoZ18 = empCost1_3_total + empCost4_18_total;
-  const savingsZUoZ = withoutSubsidyHorizon - totalZUoZ18;
-  const savingsZUoZPct = horizon > 0 ? (savingsZUoZ / withoutSubsidyHorizon) * 100 : 0;
+  return { brutto, social, health, ccp, ratio, agreedHours, standardHours,
+           pct, cap, capFull, isCapped, effectivePct,
+           contribMonthly, contribTotal, mentorMonthly, mentorMonths, mentorTotal,
+           dur, ret, horizon,
+           empCostSubsidyMonthly, empCostSubsidyTotal, empCostRetentionTotal,
+           totalHorizon, withoutSubsidyHorizon, savings, savingsPct,
+           contrib3mo, totalZUoZ18, savingsZUoZ, savingsZUoZPct,
+           extraSavings: savings - savingsZUoZ };
+}
 
-  const extraSavings = savings - savingsZUoZ;
-
-  return { brutto, social, health, ccp, pct, cap, dur, ret, horizon, mentorMonths,
-           isCapped, effectivePct,
-           contribMonthly, empCostSubsidyMonthly,
-           empCostSubsidyTotal, contribTotal, empCostRetentionTotal, totalHorizon,
-           withoutSubsidyHorizon, savings, savingsPct, contrib3mo, totalZUoZ18,
-           savingsZUoZ, savingsZUoZPct, extraSavings, mentorMonthly, mentorTotal };
+// Spätne kompatibilný obal (plný úväzok)
+function computeTPP(brutto, pct, cap, dur, ret, mentorMonths) {
+  return fszCore({ brutto: brutto, agreedHours: 40, standardHours: 40,
+                   pct: pct, capFull: cap, dur: dur, ret: ret, mentorMonths: mentorMonths });
 }
 
 function setText(id, text) {
@@ -1595,47 +1729,167 @@ function distributeRound(total, count) {
   return Array.from({length: count}, (_, i) => base + (i < remainder ? 1 : 0));
 }
 
+// Prečíta vstupy, dopočíta odvodené hodnoty a vráti aj zoznam problémov.
+function readFinanceInputs() {
+  const g   = id => document.getElementById(id);
+  const num = id => { const el = g(id); return el ? parseFloat(el.value) : NaN; };
+  const val = id => { const el = g(id); return el ? el.value : ''; };
+
+  const official = !g('modeFree') || !g('modeFree').checked;
+  const prog     = val('progInput') || 'dno';
+  const preset   = FSZ_PRESETS[prog] || FSZ_PRESETS.dno;
+  const scheme   = val('schemeInput') || 'deminimis';
+  const contract = val('contractInput') || 'indefinite';
+
+  const missing = [], blockers = [];
+
+  let agreed   = num('agreedHoursInput');
+  let standard = num('standardHoursInput');
+  if (isNaN(agreed) || agreed <= 0)       missing.push('dohodnutý týždenný pracovný čas (musí byť kladný)');
+  if (isNaN(standard) || standard <= 0)   missing.push('ustanovený týždenný pracovný čas (musí byť kladný)');
+  if (!isNaN(agreed) && !isNaN(standard) && agreed > standard)
+    missing.push('dohodnutý čas nesmie presiahnuť ustanovený (' + fmt2(agreed) + ' h &gt; ' + fmt2(standard) + ' h)');
+
+  let brutto = num('bruttoInput');
+  if (isNaN(brutto) || brutto <= 0) missing.push('mesačná hrubá mzda pri zadanom úväzku');
+
+  const ratio = (!isNaN(agreed) && !isNaN(standard) && standard > 0) ? agreed / standard : 0;
+
+  // V režime podľa oznámenia sú sadzba, strop a doby odvodené – strop nemožno vypnúť.
+  let pct, capFull, dur, mentorMonths, ret;
+  if (official) {
+    pct = SCHEME_RATE[scheme] != null ? SCHEME_RATE[scheme] : 80;
+    capFull = WAGE_CAP;
+    dur = preset.dur; mentorMonths = preset.mentor; ret = preset.ret;
+  } else {
+    pct = num('pctInput');          if (isNaN(pct) || pct < 0) missing.push('sadzba pomoci v %');
+    capFull = num('capInput');      if (isNaN(capFull) || capFull < 0) missing.push('mzdový strop');
+    dur = num('durInput');          if (isNaN(dur) || dur < 0) missing.push('dĺžka príspevku v mesiacoch');
+    mentorMonths = num('mentorInput'); if (isNaN(mentorMonths) || mentorMonths < 0) missing.push('počet mesiacov mentoringu');
+    ret = num('retInput');          if (isNaN(ret) || ret < 0) missing.push('doba udržania PM');
+    if (pct > 100) pct = 100;
+    // v tomto režime je strop zadaný používateľom; 0 = vedome bez stropu
+    if (!isNaN(capFull) && capFull === 0) capFull = 0;
+  }
+
+  // Podmienky oprávnenosti – len pre FSZ I.
+  if (preset.fszI) {
+    if (contract !== 'indefinite')
+      blockers.push('Pracovný pomer musí byť uzatvorený <strong>na dobu neurčitú</strong> – zadaná je doba určitá (str. 11 oznámenia).');
+    if (!isNaN(agreed) && agreed > 0 && agreed < MIN_HOURS)
+      blockers.push('Rozsah pracovného pomeru musí byť <strong>najmenej 20 hodín týždenne</strong> – zadaných je ' +
+                    fmt2(agreed) + ' h (str. 11 oznámenia).');
+  }
+
+  // Podmienka DNO – posudzuje sa k dnešnému dňu
+  let dno = null;
+  if (prog === 'dno') {
+    const raw = val('dnoStartInput');
+    const asOf = new Date();
+    if (raw) {
+      const start = new Date(raw + 'T00:00:00');
+      const months = fullMonthsBetween(start, asOf);
+      if (months != null) dno = { months: months, ok: months >= 12, asOf: asOf, start: start };
+    }
+  }
+
+  return { official, prog, preset, scheme, contract, agreed, standard, ratio, brutto,
+           pct, capFull, dur, mentorMonths, ret, missing, blockers, dno,
+           blocked: missing.length > 0 || blockers.length > 0 };
+}
+
+const BLANK = '—';
+function blankFinanceOutputs() {
+  ['m-ccp','m-contribution','m-contribution-total','m-mentor-total','calc-brutto','calc-social',
+   'calc-health','calc-ccp-total','calc-cost-1-12-monthly','calc-cost-1-12-total',
+   'calc-cost-13-18-monthly','calc-cost-13-18-total','calc-total-18mo','calc-without-subsidy',
+   'calc-savings','mentor-monthly-row','mentor-months-row','mentor-total-row',
+   'hero-contrib-total','ss-contrib','cmp-j-contrib','cmp-j-cost','cmp-j-savings']
+   .forEach(id => setText(id, BLANK));
+}
+
 function recalcTPP() {
-  const bruttoInput = document.getElementById('bruttoInput');
-  const pctInput = document.getElementById('pctInput');
-  const capInput = document.getElementById('capInput');
-  const durInput = document.getElementById('durInput');
-  const retInput = document.getElementById('retInput');
-  const mentorInput = document.getElementById('mentorInput');
+  const f = readFinanceInputs();
 
-  let brutto = parseFloat(bruttoInput.value);
-  if (isNaN(brutto) || brutto < 100) brutto = 1700;
+  // Režim / odvodené polia v rozhraní
+  const setVal = (id, v) => { const el = document.getElementById(id); if (el && document.activeElement !== el) el.value = v; };
+  const setDis = (id, d) => { const el = document.getElementById(id); if (el) { el.disabled = d; el.style.opacity = d ? '0.65' : '1'; } };
+  ['pctInput','capInput','durInput','mentorInput','retInput'].forEach(id => setDis(id, f.official));
+  const freeNote = document.getElementById('freeModeNote');
+  if (freeNote) freeNote.style.display = f.official ? 'none' : 'block';
 
-  let pct = parseFloat(pctInput.value);
-  if (isNaN(pct) || pct < 0) pct = 80;
-  if (pct > 100) pct = 100;
+  if (f.official) {
+    setVal('pctInput', f.pct);
+    setVal('capInput', floorCent(WAGE_CAP * (f.ratio || 0)).toFixed(2));
+    setVal('durInput', f.dur); setVal('mentorInput', f.mentorMonths); setVal('retInput', f.ret);
+  }
+  setText('progHelp', f.preset.help);
+  setText('ratioOut', f.ratio > 0 ? fmt2(f.ratio * 100) + ' %' : BLANK);
+  setText('capHelp', f.official
+    ? '1 075,98 € × pomer úväzku, zaokrúhlené nadol na eurocent'
+    : 'Vlastný strop (0 = bez limitu) – mimo režimu podľa oznámenia');
+  setText('pctHelp', f.official ? 'Podľa zvolenej schémy pomoci (' + f.pct + ' % CCP)' : 'Vlastná sadzba');
+  setText('contractHelp', f.preset.fszI
+    ? 'FSZ I. vyžaduje dobu neurčitú (str. 11 oznámenia)'
+    : 'FSZ II. pripúšťa dobu určitú min. 1 rok – posudzuje sa podľa samostatného oznámenia');
 
-  let cap = parseFloat(capInput.value);
-  if (isNaN(cap) || cap < 0) cap = 0;
+  // Podmienka DNO
+  const dnoEl = document.getElementById('dnoHelp');
+  if (dnoEl) {
+    if (f.prog !== 'dno') {
+      dnoEl.innerHTML = 'Uplatní sa len pri cieľovej skupine DNO';
+    } else if (!f.dno) {
+      dnoEl.innerHTML = '⚠️ Zadajte dátum začiatku evidencie';
+    } else {
+      const d = f.dno.asOf.toLocaleDateString('sk-SK');
+      dnoEl.innerHTML = (f.dno.ok ? '✅ <strong>Podmienka DNO splnená</strong>' : '⚠️ <strong>Podmienka DNO zatiaľ nesplnená</strong>')
+        + ' – ' + f.dno.months + ' z najmenej 12 po sebe nasledujúcich mesiacov, posúdené k ' + d
+        + '. Oprávnenosť a poskytnutie príspevku posudzuje úrad podľa ďalších podmienok a dokladov.';
+    }
+  }
 
-  let dur = parseInt(durInput.value, 10);
-  if (isNaN(dur) || dur < 1) dur = 9;
-  if (dur > 24) dur = 24;
+  // Chýbajúce / neplatné vstupy a nesplnené podmienky
+  const warnEl = document.getElementById('inputWarn');
+  if (warnEl) {
+    if (f.missing.length) {
+      warnEl.innerHTML = '⚠️ <strong>Výpočet je pozastavený – doplňte alebo opravte:</strong><br>• ' + f.missing.join('<br>• ');
+      warnEl.style.display = 'block';
+    } else { warnEl.style.display = 'none'; }
+  }
+  const blockEl = document.getElementById('blockBox'), blockList = document.getElementById('blockList');
+  if (blockEl && blockList) {
+    if (f.blockers.length) {
+      blockList.innerHTML = '• ' + f.blockers.join('<br>• ');
+      blockEl.style.display = 'block';
+    } else { blockEl.style.display = 'none'; }
+  }
 
-  let ret = parseInt(retInput.value, 10);
-  if (isNaN(ret) || ret < 0) ret = 6;
+  if (f.blocked) { blankFinanceOutputs(); window.__recalced = true; return; }
 
-  let mentorMonths = parseFloat(mentorInput.value);
-  if (isNaN(mentorMonths) || mentorMonths < 0) mentorMonths = 3;
-
-  const r = computeTPP(brutto, pct, cap, dur, ret, mentorMonths);
+  const r = fszCore({ brutto: f.brutto, agreedHours: f.agreed, standardHours: f.standard,
+                      pct: f.pct, capFull: f.capFull, dur: f.dur, ret: f.ret,
+                      mentorMonths: f.mentorMonths });
+  window.__lastFinance = r;
+  const brutto = r.brutto, pct = r.pct, cap = r.cap, dur = r.dur, ret = r.ret;
+  const mentorMonths = r.mentorMonths;
   const horizon = r.horizon;
   const durPlus1 = dur + 1;
+
+  setText('m-rate', fmt2(r.pct).replace(',00', ''));
+  setText('m-ratio', fmt2(r.ratio * 100));
+  setText('mentor-monthly-row', fmt2(r.mentorMonthly) + ' €');
+  setText('mentor-months-row', mentorMonths + ' mes.');
+  setText('mentor-total-row', fmt2(r.mentorTotal) + ' €');
+  setText('m-mentor-monthly', fmt2(r.mentorMonthly));
 
   // ── Tab Finance: top metrics ──
   setText('m-ccp', fmt(r.ccp) + ' €');
   setText('m-ccp-brutto', fmt(r.brutto));
-  setText('m-contribution', fmt(r.contribMonthly) + ' €');
-  setText('m-contribution-total', fmt(r.contribTotal) + ' €');
+  setText('m-contribution', fmt2(r.contribMonthly) + ' €');
+  setText('m-contribution-total', fmt2(r.contribTotal) + ' €');
   setText('m-contribution-total-months', dur);
 
   if (r.isCapped) {
-    setText('m-contribution-pct', fmt2(r.effectivePct) + ' (efekt., limit. stropom)');
     setText('m-contribution-total-pct', fmt2(r.effectivePct) + ' (efekt.)');
     setText('m-contribution-capnote', ', strop ' + fmt2(r.cap) + ' €/mes.');
     document.getElementById('capWarning').style.display = 'block';
@@ -1647,7 +1901,7 @@ function recalcTPP() {
   }
 
   // ── Tab Finance: mentor metric ──
-  setText('m-mentor-total', '~' + fmt(r.mentorTotal) + ' €');
+  setText('m-mentor-total', fmt2(r.mentorTotal) + ' €');
   setText('m-mentor-months', fmt(r.mentorMonths));
 
   // ── Tab Finance: CCP breakdown ──
@@ -1768,23 +2022,20 @@ function showTab(id) {
 
 // Helper: read current input values (with fallback defaults)
 function getCurrentInputs() {
-  const brutto = parseFloat(document.getElementById('bruttoInput').value) || 1700;
-  let pct = parseFloat(document.getElementById('pctInput').value);
-  if (isNaN(pct) || pct < 0) pct = 80;
-  if (pct > 100) pct = 100;
-  let cap = parseFloat(document.getElementById('capInput').value);
-  if (isNaN(cap) || cap < 0) cap = 0;
-  let dur = parseInt(document.getElementById('durInput').value, 10);
-  if (isNaN(dur) || dur < 1) dur = 9;
-  if (dur > 24) dur = 24;
-  let ret = parseInt(document.getElementById('retInput').value, 10);
-  if (isNaN(ret) || ret < 0) ret = 6;
-  let mentorMonths = parseFloat(document.getElementById('mentorInput').value);
-  if (isNaN(mentorMonths) || mentorMonths < 0) mentorMonths = 3;
-  return { brutto, pct, cap, dur, ret, mentorMonths };
+  const f = readFinanceInputs();
+  const safe = {
+    brutto: (isNaN(f.brutto) || f.brutto <= 0) ? 1700 : f.brutto,
+    agreedHours: (isNaN(f.agreed) || f.agreed <= 0) ? 40 : f.agreed,
+    standardHours: (isNaN(f.standard) || f.standard <= 0) ? 40 : f.standard,
+    pct: isNaN(f.pct) ? 80 : f.pct,
+    capFull: isNaN(f.capFull) ? WAGE_CAP : f.capFull,
+    dur: isNaN(f.dur) ? 9 : f.dur,
+    ret: isNaN(f.ret) ? 6 : f.ret,
+    mentorMonths: isNaN(f.mentorMonths) ? 3 : f.mentorMonths
+  };
+  return Object.assign({}, safe, { cap: safe.capFull });
 }
 
-// CHART 1 – Monthly cost breakdown (Jaroslava full-time) — initialized from current inputs
 function buildChartMonthly() {
   window.chart1Built = true;
   const inp = getCurrentInputs();
@@ -1857,9 +2108,14 @@ function buildChartCompare() {
 
 // Wire up the input fields
 document.addEventListener('DOMContentLoaded', function() {
-  ['bruttoInput','pctInput','capInput','durInput','retInput','mentorInput'].forEach(id => {
+  ['bruttoInput','pctInput','capInput','durInput','retInput','mentorInput',
+   'agreedHoursInput','standardHoursInput','progInput','schemeInput','contractInput',
+   'dnoStartInput','modeOfficial','modeFree'].forEach(id => {
     const el = document.getElementById(id);
-    if (el) el.addEventListener('input', recalcTPP);
+    if (!el) return;
+    // 'change' pokrýva <select>, radio a dátum; 'input' textové a číselné polia
+    el.addEventListener('input', recalcTPP);
+    el.addEventListener('change', recalcTPP);
   });
   recalcTPP();
   window.__recalced = true; // subsequent recalcTPP() calls (user edits) will flash changed values
@@ -1903,7 +2159,11 @@ function updateEvidence(){
     wrap.innerHTML = '(<span id="evid-months">' + months + '</span> ' + word + ')';
   }
 }
-document.addEventListener('DOMContentLoaded', updateEvidence);
+document.addEventListener('DOMContentLoaded', function(){
+  updateEvidence();
+  const el = document.getElementById('elig-asof');
+  if (el) el.textContent = new Date().toLocaleDateString('sk-SK');
+});
 
 // CHART 3 + 4 – Part-time comparison: Jaroslava vs Student (dynamic, wage-aware)
 // ---------------------------------------------------------------------------
@@ -1912,9 +2172,9 @@ document.addEventListener('DOMContentLoaded', updateEvidence);
 // Študent (DoBPŠ): odvodová odpočítateľná položka 200 € (bez dôchodkových odvodov),
 //   nad 200 €: starobné 14 % + invalidné 3 % + rezervný fond 4,75 % = 21,75 %
 //   z celej mzdy: úrazové 0,8 % + garančné 0,25 % = 1,05 %; zdravotné poistenie 0 %
-const PT_LEVY = 1.362, PT_CAP = 537.99, PT_DUR = 9, PT_RET = 6;
+const PT_LEVY = 1.362, PT_DUR = 9, PT_RET = 6;
 const PT_OOP = 200, PT_PENS = 0.2175, PT_ACC = 0.0105;
-const PT_MENTOR_CAP = 322.79 * 0.5, PT_MENTOR_MONTHS = 3, PT_N = 42;
+const PT_MENTOR_MONTHS = 3, PT_N = 42;
 
 let ptChartMonthly = null, ptChartCumul = null;
 
@@ -1929,28 +2189,28 @@ function ptStudentParts(b, oop){
 }
 
 function ptModel(){
-  let bJ = parseFloat(document.getElementById('ptJaroBrutto').value);
-  let bS = parseFloat(document.getElementById('ptStudBrutto').value);
-  let oop = parseFloat((document.getElementById('ptOOP') || {}).value);
-  if (isNaN(bJ) || bJ < 0) bJ = 850;
-  if (isNaN(bS) || bS < 0) bS = 700;
-  if (isNaN(oop) || oop < 0) oop = PT_OOP;
+  const num = id => { const el = document.getElementById(id); return el ? parseFloat(el.value) : NaN; };
+  let bJ  = num('ptJaroBrutto');     if (isNaN(bJ) || bJ < 0) bJ = 850;
+  let bS  = num('ptStudBrutto');     if (isNaN(bS) || bS < 0) bS = 700;
+  let oop = num('ptOOP');            if (isNaN(oop) || oop < 0) oop = PT_OOP;
+  let ah  = num('ptAgreedHours');    if (isNaN(ah) || ah <= 0) ah = 20;
+  let sh  = num('ptStandardHours');  if (isNaN(sh) || sh <= 0) sh = 40;
+  if (ah > sh) ah = sh;
 
-  const ccpJ = bJ * PT_LEVY;
-  const sub  = Math.min(ccpJ * 0.8, PT_CAP);
-  const mJ1  = ccpJ - sub;      // mesiace 1–9
-  const mJ2  = ccpJ;            // mesiace 10+
-  const sp   = ptStudentParts(bS, oop);
+  // Rovnaké výpočtové jadro ako hlavný kalkulátor (prioritný balík: 9 / 3 / 6 mes.)
+  const core = fszCore({ brutto: bJ, agreedHours: ah, standardHours: sh,
+                         pct: SCHEME_RATE.deminimis, capFull: WAGE_CAP,
+                         dur: PT_DUR, ret: PT_RET, mentorMonths: PT_MENTOR_MONTHS });
+
+  const ccpJ = core.ccp, sub = core.contribMonthly;
+  const mJ1 = core.empCostSubsidyMonthly, mJ2 = ccpJ;
+  const mentor = core.mentorMonthly;
+
+  const sp = ptStudentParts(bS, oop);
   const ccpS = sp.ccp;
-  const mentor = Math.min(ccpJ * 0.15, PT_MENTOR_CAP);
+  const ccpS_atJ = ptStudentParts(bJ, oop).ccp;
+  const gapTotal = mJ2 - ccpS, gapWage = ccpS_atJ - ccpS, gapForm = mJ2 - ccpS_atJ;
 
-  // rozklad rozdielu po skončení príspevku
-  const ccpS_atJ = ptStudentParts(bJ, oop).ccp; // študent pri Jaroslavinej mzde
-  const gapTotal = mJ2 - ccpS;
-  const gapWage  = ccpS_atJ - ccpS;             // podiel spôsobený vyššou mzdou
-  const gapForm  = mJ2 - ccpS_atJ;              // podiel spôsobený formou zamestnania
-
-  // kumulatívny priesečník
   let cJ = 0, cS = 0, cross = null;
   const cumJ = [], cumS = [], monJ = [], monS = [];
   for (let m = 1; m <= PT_N; m++){
@@ -1960,14 +2220,14 @@ function ptModel(){
     cumJ.push(Math.round(cJ)); cumS.push(Math.round(cS));
     if (cross === null && cJ > cS) cross = m;
   }
-  // presnejší priesečník aj za horizont grafu
   let crossExact = cross;
   if (crossExact === null && mJ2 > ccpS){
     const lead = PT_DUR * (ccpS - mJ1);
     crossExact = PT_DUR + Math.ceil(lead / (mJ2 - ccpS));
   }
 
-  return { bJ, bS, oop, ccpJ, ccpS, sub, mJ1, mJ2, mentor, sp,
+  return { bJ, bS, oop, agreedHours: ah, standardHours: sh, ratio: core.ratio, core,
+           ccpJ, ccpS, sub, cap: core.cap, mJ1, mJ2, mentor, sp,
            gapTotal, gapWage, gapForm, cross, crossExact, cumJ, cumS, monJ, monS };
 }
 
@@ -1997,7 +2257,9 @@ function recalcPT(){
   // profilové karty
   ptSet('pt-j-brutto', ptEur(r.bJ) + '/mes.');
   ptSet('pt-j-ccp',    ptEur(r.ccpJ) + '/mes.');
+  ptSet('pt-j-cap',    ptEur(r.cap) + '/mes.');
   ptSet('pt-j-sub',    ptEur(r.sub) + '/mes.');
+  ptSet('pt-ratio-out', ptEur(r.ratio * 100).replace(' €','') + ' %');
   ptSet('pt-j-m1',     ptEur(r.mJ1) + '/mes.');
   ptSet('pt-j-m2',     ptEur(r.mJ2) + '/mes.');
   ptSet('pt-j-mentor', ptEur(r.mentor) + '/mes.');
@@ -2034,7 +2296,7 @@ function recalcPT(){
   const nm = document.getElementById('pt-note-monthly');
   if (nm){
     nm.innerHTML = '<strong>Mesačný priesečík: po 9. mesiaci.</strong> Počas prvých 9 mesiacov (príspevok NP FSZ, strop ' +
-      ptEur(PT_CAP) + '/mes.) je Jaroslava lacnejšia (' + ptEur0(r.mJ1) + ' vs. ' + ptEur0(r.ccpS) +
+      ptEur(r.cap) + '/mes.) je Jaroslava lacnejšia (' + ptEur0(r.mJ1) + ' vs. ' + ptEur0(r.ccpS) +
       '/mes.). Od 10. mesiaca (povinné udržanie PM, bez príspevku) je jej mesačný náklad ' +
       (r.mJ2 > r.ccpS ? 'vyšší' : 'nižší') + ' (' + ptEur0(r.mJ2) + ' vs. ' + ptEur0(r.ccpS) + '/mes.).';
   }

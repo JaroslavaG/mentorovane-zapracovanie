@@ -10,25 +10,43 @@ Interactive web application that calculates how much a Slovak employer can recei
 
 ## What the app calculates
 
-After entering a gross salary, the app instantly computes the total labour cost (TLC), the monthly subsidy from the Labour Office (80 % of TLC capped at €1,075.98/month), the mentor allowance (3 months, capped at €322.79/month), the employer's total costs over the 15-month horizon (9 months of subsidy + 6 months of obligatory job retention) and the resulting savings. All parameters — percentage, caps, durations — are editable and changes propagate instantly to all charts and tables.
+The employer selects the **target group**, the **aid scheme** and the **contract type**, and enters the **agreed and standard weekly working hours** and the **monthly gross wage for that working time**. The app instantly computes the total labour cost (TLC), the monthly wage subsidy, the maximum mentor allowance, the employer's costs over the whole subsidy and job-retention period, and the resulting savings.
 
-The calculator ships with four presets:
+Calculation rules per Notice No. 9/2026/§54, Update No. 8:
 
-| Preset | Subsidy | Mentoring | Job retention |
+- **Working-time ratio** = agreed hours ÷ standard hours. The wage is not reduced by it again — it is entered as the amount actually agreed for that working time.
+- **Wage subsidy** = the lower of *rate × TLC* and *€1,075.98 × working-time ratio*, rounded down to the nearest cent (p. 12). The rate is 80 % under de minimis; under the state aid scheme 50 % (disadvantaged worker) or 75 % (worker with a disability).
+- **Maximum mentor allowance** = €322.79 × working-time ratio, rounded down (pp. 13–14). The amount derives from the national average wage, **not from the hired employee's wage**, and is not multiplied by the number of mentees. It is shown as an indicative maximum for whole months of mentoring.
+- **FSZ I conditions** — a fixed-term contract or fewer than 20 hours a week shows the unmet condition and suspends the subsidy estimate (p. 11). The threshold is checked in hours, so e.g. 18.75 h out of 37.5 h does not meet it.
+- **Long-term unemployment condition** — at least 12 consecutive months of registration, evaluated from the registration start date as of today. The result is shown as *condition met*; eligibility is decided by the Labour Office.
+- **TLC** = gross wage × 136.2 % (36.2 % employer contributions) — a model assumption.
+
+Support periods follow the selected target group; switching keeps the entered wage and hours:
+
+| Target group | Subsidy | Mentoring | Job retention |
 |---|---|---|---|
-| **Priority group** (long-term unemployed, ISCED 0–2, disabled and 50+, no first regular job) | 9 mo. | 3 mo. | 6 mo. |
-| Other disadvantaged jobseekers / NEET youth | 6 mo. | 2 mo. | 4 mo. |
-| Programme FSZ II (economically inactive people in material need) | 6 mo. | 2 mo. | 4 mo. |
-| State aid scheme (above the de minimis ceiling) | 50 % TLC, 9 mo. | 3 mo. | 6 mo. |
+| **FSZ I – priority group** (long-term unemployed, ISCED 0–2, disabled and 50+, no first regular job) | 9 mo. | 3 mo. | 6 mo. |
+| FSZ I – other disadvantaged jobseekers / NEET youth | 6 mo. | 2 mo. | 4 mo. |
+| FSZ II – economically inactive people in material need (own rules) | 6 mo. | 2 mo. | 4 mo. |
+
+The app has two modes. **Per the notice**, the rate, cap and periods are derived and locked, so the cap cannot be switched off by accident. **Free simulation** allows custom parameters and is clearly labelled in the interface. A missing or invalid input suspends the calculation with an explanation.
+
+Reference values (FSZ I, long-term unemployed, de minimis, open-ended contract, 40 h standard week, whole months):
+
+| Working time | Gross wage | Subsidy / mo. | Subsidy over 9 mo. | Mentor max. / mo. | Mentor max. over 3 mo. |
+|---|---:|---:|---:|---:|---:|
+| 20 h · 50 % | €850 | €537.99 | €4,841.91 | €161.39 | €484.17 |
+| 30 h · 75 % | €1,275 | €806.98 | €7,262.82 | €242.09 | €726.27 |
+| 40 h · 100 % | €1,700 | €1,075.98 | €9,683.82 | €322.79 | €968.37 |
 
 ![Interactive calculator with editable parameters and labour cost breakdown](assets/02-kalkulacka.png)
 
 ## Contents — 7 tabs
 
 1. **Profile & eligibility** — model candidate profile and verification of conditions across jobseeker categories
-2. **Financial calculations** — interactive calculator with labour cost breakdown and monthly cost chart
+2. **Financial calculations** — interactive calculator with target group, aid scheme and working hours, FSZ I condition checks, a separate mentor card, labour cost breakdown and monthly cost chart
 3. **Comparison of programme groups** — employer costs by candidate category (long-term unemployed, other disadvantaged jobseekers, NEET youth, non-eligible)
-4. **Part-time: employee vs. student** — comparison of a subsidised part-time employee (0.5 FTE) with a student worker agreement; both gross wages and the social-contribution allowance are editable, with a breakdown separating the wage-level effect from the employment-form effect, the cumulative cost break-even point and a SWOT analysis
+4. **Part-time: employee vs. student** — comparison of a subsidised part-time employee with a student worker agreement; it uses **the same calculation engine** as the main calculator, so identical inputs give the identical subsidy and mentor maximum; both gross wages, the weekly hours and the social-contribution allowance are editable, with a breakdown separating the wage-level effect from the employment-form effect, the cumulative cost break-even point and a SWOT analysis
 5. **Step-by-step guide for employers** — 7 steps from eligibility check to job retention, with a timeline of obligations
 6. **Rights & obligations** — overview of commitments including subsidy repayment conditions
 7. **Changes 2026** — Update No. 8, comparison with the original 2024 rules, project history and a comparison of programmes FSZ I vs FSZ II
