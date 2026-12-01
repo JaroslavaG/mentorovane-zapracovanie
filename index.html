@@ -938,7 +938,7 @@ body{font-family:'Inter',sans-serif;background:#FAF6F0;color:var(--text);min-hei
         <div class="calc-field">
           <label>Jaroslava – hrubá mzda pri zadanom úväzku</label>
           <div class="calc-input-row">
-            <input type="number" id="ptJaroBrutto" value="850" min="0" step="10">
+            <input type="number" id="ptJaroBrutto" value="800" min="0" step="10">
             <span class="calc-label">€/mes.</span>
           </div>
           <div class="calc-help">Pracovný pomer · odvody zamestnávateľa 36,2 % (predpoklad modelu)</div>
@@ -957,7 +957,7 @@ body{font-family:'Inter',sans-serif;background:#FAF6F0;color:var(--text);min-hei
             <input type="number" id="ptStandardHours" value="40" min="0.25" max="80" step="0.25">
             <span class="calc-label">h/týž.</span>
           </div>
-          <div class="calc-help">Pomer úväzku = <strong id="pt-ratio-out">50,0 %</strong></div>
+          <div class="calc-help">Pomer úväzku = <strong id="pt-ratio-out">50,00 %</strong></div>
         </div>
         <div class="calc-field">
           <label>Študent – hrubá mzda (DoBPŠ)</label>
@@ -980,20 +980,20 @@ body{font-family:'Inter',sans-serif;background:#FAF6F0;color:var(--text);min-hei
       <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px;">
         <button onclick="ptEqualise();"
           style="font-size:10.5px;font-weight:600;color:var(--teal);background:var(--teal-light);border:1px solid #C9DDF2;border-radius:6px;padding:8px 12px;cursor:pointer;">⚖️ Zrovnať mzdy – izolovať čistý efekt NP FSZ</button>
-        <button onclick="document.getElementById('ptJaroBrutto').value=850;document.getElementById('ptStudBrutto').value=700;recalcPT();"
-          style="font-size:10.5px;font-weight:500;color:var(--blue-accent);background:var(--white);border:1px solid var(--rule);border-radius:6px;padding:8px 12px;cursor:pointer;">↩️ Späť na trhový scenár (850 € vs. 700 €)</button>
+        <button onclick="document.getElementById('ptJaroBrutto').value=800;document.getElementById('ptStudBrutto').value=700;recalcPT();"
+          style="font-size:10.5px;font-weight:500;color:var(--blue-accent);background:var(--white);border:1px solid var(--rule);border-radius:6px;padding:8px 12px;cursor:pointer;">↩️ Späť na trhový scenár (800 € vs. 700 €)</button>
       </div>
 
       <div class="profile-compare" style="margin-top:16px;">
         <div class="profile-card jara">
           <div class="profile-name">👩‍💼 Jaroslava (NP FSZ, 0,5 FTE)</div>
           <div class="profile-role">Asistentka controllingu · 20 h/týždeň · DNO</div>
-          <div class="profile-row"><span>Hrubá mzda</span><span id="pt-j-brutto">850,00 €/mes.</span></div>
-          <div class="profile-row"><span>Celková cena práce (CCP)</span><span id="pt-j-ccp">1 157,70 €/mes.</span></div>
+          <div class="profile-row"><span>Hrubá mzda</span><span id="pt-j-brutto">800,00 €/mes.</span></div>
+          <div class="profile-row"><span>Celková cena práce (CCP)</span><span id="pt-j-ccp">1 089,60 €/mes.</span></div>
           <div class="profile-row"><span>Mzdový strop pri tomto úväzku</span><span id="pt-j-cap">537,99 €/mes.</span></div>
           <div class="profile-row"><span>Mzdový príspevok ÚPSVaR (mes. 1–9)</span><span id="pt-j-sub">537,99 €/mes.</span></div>
-          <div class="profile-row"><span>Náklad firmy (mes. 1–9)</span><span id="pt-j-m1">619,71 €/mes.</span></div>
-          <div class="profile-row"><span>Náklad firmy (mes. 10–15, udržanie)</span><span id="pt-j-m2">1 157,70 €/mes.</span></div>
+          <div class="profile-row"><span>Náklad firmy (mes. 1–9)</span><span id="pt-j-m1">551,61 €/mes.</span></div>
+          <div class="profile-row"><span>Náklad firmy (mes. 10–15, udržanie)</span><span id="pt-j-m2">1 089,60 €/mes.</span></div>
           <div class="profile-row"><span>Maximum na mentora (3 mes., 322,79 € × úväzok)</span><span id="pt-j-mentor">161,39 €/mes.</span></div>
           <div class="profile-row"><span>Záväzok zamestnávateľa</span><span>doba neurčitá + 6 mes. udržanie</span></div>
         </div>
@@ -1018,11 +1018,11 @@ body{font-family:'Inter',sans-serif;background:#FAF6F0;color:var(--text);min-hei
       </div>
       <table class="data-table">
         <tbody>
-          <tr><td>Náklad na Jaroslavu (CCP)</td><td style="text-align:right;" id="pt-d-jaro">1 157,70 €</td></tr>
+          <tr><td>Náklad na Jaroslavu (CCP)</td><td style="text-align:right;" id="pt-d-jaro">1 089,60 €</td></tr>
           <tr><td>Náklad na študenta (CCP)</td><td style="text-align:right;" id="pt-d-stud">816,10 €</td></tr>
-          <tr class="highlight"><td><strong>Celkový mesačný rozdiel</strong></td><td style="text-align:right;" id="pt-d-total"><strong>341,60 €</strong></td></tr>
-          <tr><td>→ z toho <strong>vyššia hrubá mzda</strong> (mzdová politika, nie projekt)</td><td style="text-align:right;" id="pt-d-wage">184,20 € (54 %)</td></tr>
-          <tr><td>→ z toho <strong>forma zamestnania</strong> (pracovný pomer vs. dohoda)</td><td style="text-align:right;" id="pt-d-form">157,40 € (46 %)</td></tr>
+          <tr class="highlight"><td><strong>Celkový mesačný rozdiel</strong></td><td style="text-align:right;" id="pt-d-total"><strong>273,50 €</strong></td></tr>
+          <tr><td>→ z toho <strong>vyššia hrubá mzda</strong> (mzdová politika, nie projekt)</td><td style="text-align:right;" id="pt-d-wage">122,80 € (45 %)</td></tr>
+          <tr><td>→ z toho <strong>forma zamestnania</strong> (pracovný pomer vs. dohoda)</td><td style="text-align:right;" id="pt-d-form">150,70 € (55 %)</td></tr>
         </tbody>
       </table>
       <div class="disclaimer" id="pt-d-note">
@@ -1082,7 +1082,7 @@ body{font-family:'Inter',sans-serif;background:#FAF6F0;color:var(--text);min-hei
             <div class="swot-box w">
               <div class="swot-label">SLABÉ STRÁNKY</div>
               <div class="swot-item">Vyššia "papierová" hrubá mzda</div>
-              <div class="swot-item">Po 9. mesiaci vyšší mesačný náklad ako pri brigádnikovi (pri rovnakej mzde 850 € je rozdiel ~157 €/mes.)</div>
+              <div class="swot-item">Po 9. mesiaci vyšší mesačný náklad ako pri brigádnikovi (pri rovnakej mzde 800 € je rozdiel ~151 €/mes.)</div>
               <div class="swot-item">Administratívna záťaž žiadosti o príspevok</div>
             </div>
             <div class="swot-box o">
@@ -1135,8 +1135,8 @@ body{font-family:'Inter',sans-serif;background:#FAF6F0;color:var(--text);min-hei
     <div class="card">
       <div class="card-title">🎯 Celkové zhrnutie a odporúčanie</div>
       <div style="font-size:12.5px;color:var(--text-mid);line-height:1.8;">
-        <p style="margin-bottom:10px;">Z čisto <strong>nákladového</strong> pohľadu na 20 h/týždeň platí: počas <strong>prvých 9 mesiacov</strong> (trvanie príspevku podľa Aktualizácie č. 8) je zamestnanie Jaroslavy v rámci NP FSZ jednoznačne lacnejšie – náklad firmy je <strong>približne 1,3× nižší</strong> ako pri študentovi (620 € vs. 816 €/mes. v trhovom scenári), čo predstavuje úsporu ~1 768 € za 9 mesiacov. Po skončení príspevku, počas povinného udržania PM, sa výhoda obracia.<br><br><strong>Kľúčové upozornenie k interpretácii:</strong> v trhovom scenári porovnávame Jaroslavu pri 850 € s brigádnikom pri 700 €, takže <strong>viac ako polovicu</strong> mesačného rozdielu po 9. mesiaci (184 € z 342 €, t. j. 54 %) spôsobuje <strong>jednoducho vyššia hrubá mzda</strong>, nie forma zamestnania ani ukončenie dotácie. Kumulatívny priesečník preto v tomto scenári vychádza už na <strong>15. mesiac</strong>. Ak obom priradíme <strong>rovnakú hrubú mzdu 850 €</strong>, rozdiel klesne na 157 €/mes. a priesečník sa posunie až na <strong>~31. mesiac</strong>; pri rovnakej mzde 700 € dokonca na <strong>~36. mesiac</strong>. Skutočná nákladová výhoda NP FSZ je teda podstatne trvácnejšia, než naznačuje porovnanie rôzne odmeňovaných pozícií – preto sú mzdy v module <strong>editovateľné</strong> a nájdete tu aj tlačidlo na ich zrovnanie.</p>
-        <p style="margin-bottom:10px;">Inak povedané: na <strong>krátkodobom horizonte (do 1 roka)</strong> je zamestnanie Jaroslavy na skrátený úväzok jednoznačne výhodnejšie. Pri <strong>strednom a dlhšom horizonte (15+ mesiacov)</strong> je z čisto priamych mzdových nákladov výhodnejší študent – tento rozdiel je však potrebné posudzovať spolu s kvalitatívnymi faktormi zo SWOT analýzy (skúsenosti, stabilita, produktivita, absencia opakovaného zaškoľovania), ktoré pri pozícii vyžadujúcej odbornosť (napr. controlling) výrazne hovoria v prospech skúsenej zamestnankyne.</p>
+        <p style="margin-bottom:10px;">Z čisto <strong>nákladového</strong> pohľadu na 20 h/týždeň platí: počas <strong>prvých 9 mesiacov</strong> (trvanie príspevku podľa Aktualizácie č. 8) je zamestnanie Jaroslavy v rámci NP FSZ jednoznačne lacnejšie – náklad firmy je <strong>približne 1,5× nižší</strong> ako pri študentovi (552 € vs. 816 €/mes. v trhovom scenári), čo predstavuje úsporu ~2 380 € za 9 mesiacov. Po skončení príspevku, počas povinného udržania PM, sa výhoda obracia.<br><br><strong>Kľúčové upozornenie k interpretácii:</strong> v trhovom scenári porovnávame Jaroslavu pri 800 € s brigádnikom pri 700 €, takže <strong>takmer polovicu</strong> mesačného rozdielu po 9. mesiaci (123 € z 274 €, t. j. 45 %) spôsobuje <strong>jednoducho vyššia hrubá mzda</strong>, nie forma zamestnania ani ukončenie dotácie. Kumulatívny priesečník preto v tomto scenári vychádza na <strong>18. mesiac</strong>. Ak obom priradíme <strong>rovnakú hrubú mzdu 800 €</strong>, rozdiel klesne na 151 €/mes. a priesečník sa posunie až na <strong>~33. mesiac</strong>; pri rovnakej mzde 700 € dokonca na <strong>~36. mesiac</strong>. Skutočná nákladová výhoda NP FSZ je teda podstatne trvácnejšia, než naznačuje porovnanie rôzne odmeňovaných pozícií – preto sú mzdy v module <strong>editovateľné</strong> a nájdete tu aj tlačidlo na ich zrovnanie.</p>
+        <p style="margin-bottom:10px;">Inak povedané: na <strong>krátkodobom horizonte (do 1 roka)</strong> je zamestnanie Jaroslavy na skrátený úväzok jednoznačne výhodnejšie. Pri <strong>strednom a dlhšom horizonte (od ~18. mesiaca v trhovom scenári)</strong> je z čisto priamych mzdových nákladov výhodnejší študent – tento rozdiel je však potrebné posudzovať spolu s kvalitatívnymi faktormi zo SWOT analýzy (skúsenosti, stabilita, produktivita, absencia opakovaného zaškoľovania), ktoré pri pozícii vyžadujúcej odbornosť (napr. controlling) výrazne hovoria v prospech skúsenej zamestnankyne.</p>
         <p>Pre zamestnávateľa, ktorý zvažuje skrátený úväzok, predstavuje kombinácia <strong>"skúsený zamestnanec na 20h v rámci NP FSZ"</strong> najsilnejší argument práve v <strong>prvom roku spolupráce</strong> – ak sa po tomto období osvedčí, prirodzeným ďalším krokom je zváženie prechodu na <strong>plný úväzok</strong> (záložka „Finančné prepočty"), kde príspevok 1 075,98 €/mes. počas 9 mesiacov prináša úsporu <span class="swot-savings">30 %</span> aj v absolútnom vyjadrení podstatne vyššiu.</p>
       </div>
       <div class="disclaimer">
@@ -2197,7 +2197,7 @@ function ptStudentParts(b, oop){
 
 function ptModel(){
   const num = id => { const el = document.getElementById(id); return el ? parseFloat(el.value) : NaN; };
-  let bJ  = num('ptJaroBrutto');     if (isNaN(bJ) || bJ < 0) bJ = 850;
+  let bJ  = num('ptJaroBrutto');     if (isNaN(bJ) || bJ < 0) bJ = 800;
   let bS  = num('ptStudBrutto');     if (isNaN(bS) || bS < 0) bS = 700;
   let oop = num('ptOOP');            if (isNaN(oop) || oop < 0) oop = PT_OOP;
   let ah  = num('ptAgreedHours');    if (isNaN(ah) || ah <= 0) ah = 20;
